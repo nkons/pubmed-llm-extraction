@@ -1,0 +1,44 @@
+{
+ "pmid": "35967851",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:12:20+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "lung infection",
+    "name": "lung infection",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "P. aeruginosa infection",
+    "name": "bacterial infection",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "carbapenem",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "P. aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

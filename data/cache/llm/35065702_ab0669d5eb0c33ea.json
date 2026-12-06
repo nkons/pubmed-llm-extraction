@@ -1,0 +1,59 @@
+{
+ "pmid": "35065702",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:03:22+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Lower respiratory infections",
+    "name": "lower respiratory infection",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Staphylococcus aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Streptococcus pneumoniae",
+    "name": "Streptococcus pneumoniae"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "S aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "E coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "A baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "K pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

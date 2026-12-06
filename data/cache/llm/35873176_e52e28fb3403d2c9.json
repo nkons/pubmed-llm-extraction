@@ -1,0 +1,96 @@
+{
+ "pmid": "35873176",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:12:56+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "third-generation cephalosporines",
+    "name": "third-generation cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "aminoglycosides",
+    "name": "aminoglycoside",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "fluroquinolones",
+    "name": "fluoroquinolone",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "carbapenems",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "infection control procedure",
+    "name": "infection control",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella spp.",
+    "name": "Klebsiella"
+   },
+   {
+    "mention": "Enterobacter spp.",
+    "name": "Enterobacter"
+   },
+   {
+    "mention": "Enterobacter cloacae complex",
+    "name": "Enterobacter cloacae complex"
+   },
+   {
+    "mention": "Enterobacter kobei",
+    "name": "Enterobacter kobei"
+   },
+   {
+    "mention": "Enterobacter asburiae",
+    "name": "Enterobacter asburiae"
+   },
+   {
+    "mention": "Enterobacter roggenkampii",
+    "name": "Enterobacter roggenkampii"
+   },
+   {
+    "mention": "Enterobacter hormaechei",
+    "name": "Enterobacter hormaechei"
+   },
+   {
+    "mention": "E. cloacae",
+    "name": "Enterobacter cloacae"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "pmid": "36590586",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:11:37+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Bloodstream infections",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "BSIs",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "penicillins",
+    "name": "penicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cephalosporins",
+    "name": "cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftazidime",
+    "name": "ceftazidime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefepime",
+    "name": "cefepime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ampicillin-sulbactam",
+    "name": "ampicillin-sulbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "aztreonam",
+    "name": "aztreonam",
+    "drug_class": "monobactam",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "β-lactam/β-lactamase inhibitor combinations",
+    "name": "beta-lactam/beta-lactamase inhibitor combination",
+    "drug_class": "antibiotic combination",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "piperacillin-tazobactam",
+    "name": "piperacillin-tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "coagulase-negative Staphylococci",
+    "name": "coagulase-negative staphylococci"
+   },
+   {
+    "mention": "Staphylococcus aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "Enterococci",
+    "name": "Enterococcus"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "S. aureus",
+    "name": "Staphylococcus aureus"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

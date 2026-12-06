@@ -1,0 +1,76 @@
+{
+ "pmid": "35051212",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:09:59+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "invasive infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "colonized",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "colonization",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "aminopenicillins",
+    "name": "aminopenicillin",
+    "drug_class": "penicillin",
+    "context": "therapy"
+   },
+   {
+    "mention": "carbapenems",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   },
+   {
+    "mention": "cephalosporins",
+    "name": "cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "fluoroquinolones",
+    "name": "fluoroquinolone",
+    "drug_class": "fluoroquinolone",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Enterobacter cloacae",
+    "name": "Enterobacter cloacae"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

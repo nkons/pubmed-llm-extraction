@@ -1,0 +1,183 @@
+{
+ "pmid": "36683677",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:10:51+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "doripenem",
+    "name": "doripenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ampicillin/sulbactam",
+    "name": "ampicillin-sulbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "minocycline",
+    "name": "minocycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "polymyxin B",
+    "name": "polymyxin B",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamicin",
+    "name": "gentamicin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "levofloxacin",
+    "name": "levofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftazidime",
+    "name": "ceftazidime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefepime",
+    "name": "cefepime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cotrimoxazole",
+    "name": "trimethoprim-sulfamethoxazole",
+    "drug_class": "sulfonamide/trimethoprim",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "piperacillin/tazobactam",
+    "name": "piperacillin-tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem-sulbactam",
+    "name": "meropenem-sulbactam",
+    "drug_class": "antibiotic combination",
+    "context": "therapy"
+   },
+   {
+    "mention": "meropenem-colistin",
+    "name": "meropenem-colistin",
+    "drug_class": "antibiotic combination",
+    "context": "therapy"
+   },
+   {
+    "mention": "polymyxins",
+    "name": "polymyxin",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "bla GES",
+    "name": "GES"
+   },
+   {
+    "mention": "bla IMI/NMC-A",
+    "name": "IMI/NMC-A"
+   },
+   {
+    "mention": "bla SME",
+    "name": "SME"
+   },
+   {
+    "mention": "bla KPC",
+    "name": "KPC"
+   },
+   {
+    "mention": "bla IMP",
+    "name": "IMP"
+   },
+   {
+    "mention": "bla VIM",
+    "name": "VIM"
+   },
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla OXA-51",
+    "name": "OXA-51"
+   },
+   {
+    "mention": "bla OXA-23",
+    "name": "OXA-23"
+   },
+   {
+    "mention": "bla OXA-58",
+    "name": "OXA-58"
+   },
+   {
+    "mention": "blaOXA-23",
+    "name": "OXA-23"
+   }
+  ]
+ }
+}

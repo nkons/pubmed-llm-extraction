@@ -1,0 +1,79 @@
+{
+ "pmid": "36544909",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:10:53+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "COVID-19",
+    "name": "COVID-19",
+    "category": "non-infectious condition"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "imipenem-cilastatin-relebactam",
+    "name": "imipenem-cilastatin-relebactam",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   },
+   {
+    "mention": "cefiderocol",
+    "name": "cefiderocol",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "ceftazidime-avibactam plus aztreonam",
+    "name": "ceftazidime-avibactam + aztreonam",
+    "drug_class": "antibiotic combination",
+    "context": "therapy"
+   },
+   {
+    "mention": "aztreonam",
+    "name": "aztreonam",
+    "drug_class": "monobactam",
+    "context": "therapy"
+   },
+   {
+    "mention": "ceftazidime-avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "P. aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "S. maltophilia",
+    "name": "Stenotrophomonas maltophilia"
+   },
+   {
+    "mention": "A. baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Gram-negative bacteria",
+    "name": "Gram-negative bacteria"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

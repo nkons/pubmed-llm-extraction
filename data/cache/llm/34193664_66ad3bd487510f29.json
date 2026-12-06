@@ -1,0 +1,67 @@
+{
+ "pmid": "34193664",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:08:47+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "bacteremia",
+    "name": "bacteremia",
+    "category": "bloodstream infection/sepsis"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacter cloacae complex",
+    "name": "Enterobacter cloacae complex"
+   },
+   {
+    "mention": "E. roggenkampii",
+    "name": "Enterobacter roggenkampii"
+   },
+   {
+    "mention": "E. asburiae",
+    "name": "Enterobacter asburiae"
+   },
+   {
+    "mention": "E. bugandensis",
+    "name": "Enterobacter bugandensis"
+   },
+   {
+    "mention": "E. hormaechei",
+    "name": "Enterobacter hormaechei"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "ampC",
+    "name": "ampC"
+   },
+   {
+    "mention": "ompC",
+    "name": "ompC"
+   },
+   {
+    "mention": "ompF",
+    "name": "ompF"
+   },
+   {
+    "mention": "ampD",
+    "name": "ampD"
+   },
+   {
+    "mention": "ampR",
+    "name": "ampR"
+   }
+  ]
+ }
+}

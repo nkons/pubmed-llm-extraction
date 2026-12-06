@@ -1,0 +1,70 @@
+{
+ "pmid": "34673293",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:10:06+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "Ceftazidime-avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "ceftolozane-tazobactam",
+    "name": "ceftolozane-tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "Minocycline",
+    "name": "minocycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "therapy"
+   },
+   {
+    "mention": "trimethoprim-sulfamethoxazole",
+    "name": "trimethoprim-sulfamethoxazole",
+    "drug_class": "sulfonamide/trimethoprim",
+    "context": "therapy"
+   },
+   {
+    "mention": "Ceftazidime-avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "meropenem-vaborbactam",
+    "name": "meropenem-vaborbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Gram-negative bacteria",
+    "name": "Gram-negative bacteria"
+   },
+   {
+    "mention": "P. aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "S. maltophilia",
+    "name": "Stenotrophomonas maltophilia"
+   },
+   {
+    "mention": "A. baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

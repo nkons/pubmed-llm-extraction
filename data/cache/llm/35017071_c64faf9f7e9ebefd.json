@@ -1,0 +1,34 @@
+{
+ "pmid": "35017071",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:11:15+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaNDM-5",
+    "name": "NDM-5"
+   },
+   {
+    "mention": "blaOXA-48",
+    "name": "OXA-48"
+   }
+  ]
+ }
+}

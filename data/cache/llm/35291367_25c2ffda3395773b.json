@@ -1,0 +1,50 @@
+{
+ "pmid": "35291367",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:12:51+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Hospital acquired infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "gastrointestinal infections",
+    "name": "gastrointestinal infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "blood stream infections",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "lower respiratory tract infections",
+    "name": "lower respiratory tract infection",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Klebsiella Pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Enterobacter Cloacae",
+    "name": "Enterobacter cloacae"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

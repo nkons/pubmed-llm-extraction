@@ -1,0 +1,61 @@
+{
+ "pmid": "35223201",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:07:03+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaOXA-48",
+    "name": "OXA-48"
+   },
+   {
+    "mention": "blaOXA-232",
+    "name": "OXA-232"
+   },
+   {
+    "mention": "blaVIM",
+    "name": "VIM"
+   },
+   {
+    "mention": "blaNDM",
+    "name": "NDM"
+   }
+  ]
+ }
+}

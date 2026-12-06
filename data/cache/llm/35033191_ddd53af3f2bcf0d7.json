@@ -1,0 +1,122 @@
+{
+ "pmid": "35033191",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:05:44+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "fever",
+    "name": "fever",
+    "category": "non-infectious condition"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "ampicillin/sulbactam",
+    "name": "ampicillin/sulbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefotaxime",
+    "name": "cefotaxime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftazidime",
+    "name": "ceftazidime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefepime",
+    "name": "cefepime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamicin",
+    "name": "gentamicin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "piperacillin/tazobactam",
+    "name": "piperacillin/tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Candida species",
+    "name": "Candida species"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaOXA-51",
+    "name": "OXA-51"
+   },
+   {
+    "mention": "TEM",
+    "name": "TEM"
+   },
+   {
+    "mention": "CTX-M-1 group",
+    "name": "CTX-M-1 group"
+   },
+   {
+    "mention": "SHV group",
+    "name": "SHV group"
+   },
+   {
+    "mention": "CTX-M-9 group",
+    "name": "CTX-M-9 group"
+   }
+  ]
+ }
+}

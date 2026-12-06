@@ -1,0 +1,135 @@
+{
+ "pmid": "36619764",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:03:53+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "colonization",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "ceftazidime/avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "CZA",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "Tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "therapy"
+   },
+   {
+    "mention": "polymyxin B",
+    "name": "polymyxin b",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   },
+   {
+    "mention": "control measures",
+    "name": "control measures",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "HMKP",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "bla KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla IMP",
+    "name": "IMP"
+   },
+   {
+    "mention": "bla OXA-48-like",
+    "name": "OXA-48-like"
+   },
+   {
+    "mention": "bla KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla OXA-48-like",
+    "name": "OXA-48-like"
+   },
+   {
+    "mention": "bla IMP",
+    "name": "IMP"
+   },
+   {
+    "mention": "bla KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla IMP",
+    "name": "IMP"
+   },
+   {
+    "mention": "bla KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla OXA-48-like",
+    "name": "OXA-48-like"
+   },
+   {
+    "mention": "bla KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "bla OXA-48-like",
+    "name": "OXA-48-like"
+   }
+  ]
+ }
+}

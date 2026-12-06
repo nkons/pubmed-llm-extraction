@@ -1,0 +1,125 @@
+{
+ "pmid": "36107878",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:06:01+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Urinary tract infection",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "community-acquired UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "CA-UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "CA-UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "UTI",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "penicillin",
+    "name": "penicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "macrolide",
+    "name": "macrolide",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "third-generation cephalosporins",
+    "name": "third-generation cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "fluoroquinolones",
+    "name": "fluoroquinolone",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "carbapenem",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Streptococcus spp.",
+    "name": "Streptococcus spp."
+   },
+   {
+    "mention": "Klebsiella spp.",
+    "name": "Klebsiella spp."
+   },
+   {
+    "mention": "Enterococcus spp.",
+    "name": "Enterococcus spp."
+   },
+   {
+    "mention": "Pseudomonas spp.",
+    "name": "Pseudomonas spp."
+   },
+   {
+    "mention": "coagulase-negative Staphylococcus spp.",
+    "name": "coagulase-negative Staphylococcus spp."
+   },
+   {
+    "mention": "E. coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella spp.",
+    "name": "Klebsiella spp."
+   },
+   {
+    "mention": "Gram-negative",
+    "name": "Gram-negative bacteria"
+   },
+   {
+    "mention": "Gram-positive",
+    "name": "Gram-positive bacteria"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

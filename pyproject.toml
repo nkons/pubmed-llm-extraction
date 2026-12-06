@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pubmed-llm-extraction"
+version = "1.0.0"
+description = "Scrape PubMed search results, extract diseases/treatments with an LLM, and visualise the findings."
+readme = "README.md"
+authors = [{ name = "Nikolaos Konstantinou" }]
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE.md"]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "openai>=3.0,<4",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "tenacity>=8.2",
+    "pandas>=2.2",
+    "xlsxwriter>=3.2",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "openpyxl>=3.1", "ruff>=0.6", "httpx2"]
+
+[project.scripts]
+pubmed-llm-extraction = "pubmed_llm_extraction.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pubmed_llm_extraction"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

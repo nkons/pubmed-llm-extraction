@@ -1,0 +1,140 @@
+{
+ "pmid": "35093183",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:07:32+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "severe infections",
+    "name": "severe infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "decolonisation",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "infected",
+    "name": "infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "carriage",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "infected",
+    "name": "infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "decolonisation",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "vancomycin",
+    "name": "vancomycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "Faecal microbiota transplantation",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "antibiotics",
+    "name": "antibiotics",
+    "drug_class": "other antibiotic",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "enterococci",
+    "name": "Enterococcus"
+   },
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "VanA",
+    "name": "VanA"
+   },
+   {
+    "mention": "blaKPC",
+    "name": "KPC"
+   },
+   {
+    "mention": "blaNDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "blaOXA",
+    "name": "OXA"
+   },
+   {
+    "mention": "VanA",
+    "name": "VanA"
+   },
+   {
+    "mention": "VanA",
+    "name": "VanA"
+   },
+   {
+    "mention": "blaNDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "VanA",
+    "name": "VanA"
+   }
+  ]
+ }
+}

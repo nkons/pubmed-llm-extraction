@@ -1,0 +1,52 @@
+{
+ "pmid": "35265537",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:06:56+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infected",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaKPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "blaOXA-23",
+    "name": "OXA-23"
+   },
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaNDM-4",
+    "name": "NDM-4"
+   },
+   {
+    "mention": "blaNDM-5",
+    "name": "NDM-5"
+   },
+   {
+    "mention": "blaIMP-4",
+    "name": "IMP-4"
+   },
+   {
+    "mention": "blaIMP-8",
+    "name": "IMP-8"
+   }
+  ]
+ }
+}

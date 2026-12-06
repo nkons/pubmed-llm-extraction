@@ -1,0 +1,49 @@
+{
+ "pmid": "35646740",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:03:50+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "tmexCD2-toprJ2",
+    "name": "tmexCD2-toprJ2"
+   },
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaKPC-2",
+    "name": "KPC-2"
+   }
+  ]
+ }
+}

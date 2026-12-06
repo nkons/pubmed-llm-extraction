@@ -1,0 +1,42 @@
+{
+ "pmid": "35014866",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:08:44+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "E. coli",
+    "name": "Escherichia coli"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaOXA-48-like",
+    "name": "OXA-48-like"
+   },
+   {
+    "mention": "blaOXA-48",
+    "name": "OXA-48"
+   },
+   {
+    "mention": "blaOXA-181",
+    "name": "OXA-181"
+   },
+   {
+    "mention": "blaNDM",
+    "name": "NDM"
+   }
+  ]
+ }
+}

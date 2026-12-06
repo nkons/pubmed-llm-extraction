@@ -1,0 +1,74 @@
+{
+ "pmid": "35019697",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:13:36+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "acute respiratory distress syndrome",
+    "name": "acute respiratory distress syndrome",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "coronavirus disease 2019 (COVID-19)",
+    "name": "coronavirus disease 2019",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "ventilator-associated pneumonia",
+    "name": "ventilator-associated pneumonia",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "urinary tract infection",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "rectal carriage",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "hospital-acquired infections",
+    "name": "hospital-acquired infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "E. coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2)",
+    "name": "severe acute respiratory syndrome coronavirus 2"
+   },
+   {
+    "mention": "SARS-CoV-2",
+    "name": "severe acute respiratory syndrome coronavirus 2"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "NDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   }
+  ]
+ }
+}

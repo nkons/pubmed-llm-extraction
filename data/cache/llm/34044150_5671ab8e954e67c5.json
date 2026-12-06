@@ -1,0 +1,45 @@
+{
+ "pmid": "34044150",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:08:32+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "ceftazidime/avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "KPC-Kp",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "KPC)-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "blaCMY-172",
+    "name": "CMY-172"
+   },
+   {
+    "mention": "CMY-2",
+    "name": "CMY-2"
+   },
+   {
+    "mention": "blaCMY-172",
+    "name": "CMY-172"
+   }
+  ]
+ }
+}

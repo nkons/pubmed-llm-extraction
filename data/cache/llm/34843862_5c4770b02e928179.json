@@ -1,0 +1,40 @@
+{
+ "pmid": "34843862",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:12:08+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "nosocomial infections",
+    "name": "nosocomial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaKPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "blaKPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "KPC-2",
+    "name": "KPC-2"
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "pmid": "34636363",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:09:30+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "invasive infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "Intestinal colonisation",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "bloodstream",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "urinary tract infections",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "MDRO infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "faecal microbiota transplantation",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "faecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "decolonisation",
+    "name": "decolonization",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   },
+   {
+    "mention": "antibiotics",
+    "name": "antibiotics",
+    "drug_class": "other antibiotic",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   },
+   {
+    "mention": "vancomycin-resistant Enterococcus",
+    "name": "Enterococcus"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

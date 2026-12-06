@@ -1,0 +1,93 @@
+{
+ "pmid": "35466635",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:04:32+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "septicaemia",
+    "name": "septicaemia",
+    "category": "bloodstream infection/sepsis"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "polymyxin B",
+    "name": "polymyxin B",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "vancomycin",
+    "name": "vancomycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "minocycline",
+    "name": "minocycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "Ampicillin-Sulbactam",
+    "name": "ampicillin-sulbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "carbapenem",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   },
+   {
+    "mention": "Colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   },
+   {
+    "mention": "polymyxin B",
+    "name": "polymyxin b",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   },
+   {
+    "mention": "vancomycin",
+    "name": "vancomycin",
+    "drug_class": "other antibiotic",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "A. baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

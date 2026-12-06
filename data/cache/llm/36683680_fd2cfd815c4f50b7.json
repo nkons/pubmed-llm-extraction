@@ -1,0 +1,79 @@
+{
+ "pmid": "36683680",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:03:40+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "nosocomial infection",
+    "name": "nosocomial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "Cefoperazone/sulbactam",
+    "name": "cefoperazone/sulbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "OXA-51",
+    "name": "OXA-51"
+   },
+   {
+    "mention": "qacE△1-sull",
+    "name": "qacE△1-sull"
+   },
+   {
+    "mention": "OXA-23",
+    "name": "OXA-23"
+   },
+   {
+    "mention": "OXA-51",
+    "name": "OXA-51"
+   },
+   {
+    "mention": "intl1",
+    "name": "intl1"
+   },
+   {
+    "mention": "qacE △ 1-sull",
+    "name": "qacE △ 1-sull"
+   },
+   {
+    "mention": "qacE △ 1-sull",
+    "name": "qacE △ 1-sull"
+   },
+   {
+    "mention": "ant (3 '') -i",
+    "name": "ant (3 '') -i"
+   },
+   {
+    "mention": "OXA-23",
+    "name": "OXA-23"
+   },
+   {
+    "mention": "OXA-51",
+    "name": "OXA-51"
+   }
+  ]
+ }
+}

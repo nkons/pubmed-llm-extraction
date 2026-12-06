@@ -1,0 +1,30 @@
+{
+ "pmid": "35108579",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:12:35+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "carbapenem",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   },
+   {
+    "mention": "polymyxin",
+    "name": "polymyxin",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "pmid": "35949468",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:13:49+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "diabetic foot infections",
+    "name": "diabetic foot infection",
+    "category": "skin/soft tissue/bone infection"
+   },
+   {
+    "mention": "infected diabetic foot ulcers",
+    "name": "diabetic foot ulcer",
+    "category": "skin/soft tissue/bone infection"
+   },
+   {
+    "mention": "diabetic foot infections",
+    "name": "diabetic foot infection",
+    "category": "skin/soft tissue/bone infection"
+   },
+   {
+    "mention": "diabetic foot infections",
+    "name": "diabetic foot infection",
+    "category": "skin/soft tissue/bone infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "amoxicillin-clavulanic acid",
+    "name": "amoxicillin-clavulanic acid",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "fluoroquinolones",
+    "name": "fluoroquinolones",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamycin",
+    "name": "gentamycin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "third generation cephalosporins",
+    "name": "third generation cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "vancomycine",
+    "name": "vancomycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "pristinamycine",
+    "name": "pristinamycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "fusidic acid",
+    "name": "fusidic acid",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Morganella morganii",
+    "name": "Morganella morganii"
+   },
+   {
+    "mention": "Klebsiella pneumonia",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Proteus spp.",
+    "name": "Proteus"
+   },
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "Staphylococcus aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "Streptococcus spp.",
+    "name": "Streptococcus"
+   },
+   {
+    "mention": "Enterococcus spp.",
+    "name": "Enterococcus"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

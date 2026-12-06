@@ -1,0 +1,1326 @@
+﻿pmid,entity_type,name,mention,category,context,grounded
+35065702,disease,lower respiratory tract infection,Lower respiratory infections,respiratory infection,,True
+35065702,pathogen,Escherichia coli,Escherichia coli,,,True
+35065702,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35065702,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35065702,pathogen,Streptococcus pneumoniae,Streptococcus pneumoniae,,,True
+35065702,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35065702,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+34851134,disease,bacterial infection,infections,other or unspecified infection,,True
+34851134,disease,antibiotic-associated hemorrhagic colitis,antibiotic-associated hemorrhagic colitis,intra-abdominal infection,,True
+34851134,disease,urinary tract infection,urinary tract infection,urinary tract infection,,True
+34851134,disease,bacteremia,bacteremia,bloodstream infection/sepsis,,True
+34851134,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+34851134,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+34851134,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+34851134,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+34851134,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+34851134,pathogen,Klebsiella oxytoca,Klebsiella oxytoca,,,True
+34851134,pathogen,Klebsiella grimontii,Klebsiella grimontii,,,True
+34851134,pathogen,Klebsiella huaxiensis,Klebsiella huaxiensis,,,True
+34851134,pathogen,Klebsiella michiganensis,Klebsiella michiganensis,,,True
+34851134,pathogen,Klebsiella pasteurii,Klebsiella pasteurii,,,True
+34851134,pathogen,Klebsiella spallanzanii,Klebsiella spallanzanii,,,True
+34851134,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34851134,resistance_gene,OXY,blaOXY,other resistance determinant,,True
+34851134,resistance_gene,CTX-M,CTX-M,other resistance determinant,,True
+34851134,resistance_gene,TEM,TEM,other resistance determinant,,True
+34851134,resistance_gene,SHV,SHV,other resistance determinant,,True
+34851134,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+35021124,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+35021124,treatment,ertapenem,ertapenem,carbapenem,susceptibility_profile,True
+35021124,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35021124,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35021124,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+35021124,resistance_gene,NDM,blaNDM-1,class B metallo-beta-lactamase,,True
+35021124,resistance_gene,IMP,blaIMP-8,class B metallo-beta-lactamase,,True
+35021124,resistance_gene,acrB,acrB,other resistance determinant,,True
+35021124,resistance_gene,oqxA,oqxA,other resistance determinant,,True
+36710978,disease,bacterial infection,infection,other or unspecified infection,,True
+36710978,disease,septic shock,septic shock,bloodstream infection/sepsis,,True
+36683680,disease,healthcare-associated infection,nosocomial infection,other or unspecified infection,,True
+36683680,treatment,cefoperazone-sulbactam,Cefoperazone/sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36683680,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36683680,resistance_gene,OXA-51,OXA-51,class D carbapenemase (OXA),,True
+36683680,resistance_gene,qacEΔ1-sull,qacE△1-sull,other resistance determinant,,True
+36683680,resistance_gene,OXA-23,OXA-23,class D carbapenemase (OXA),,True
+36683680,resistance_gene,intl1,intl1,other resistance determinant,,True
+36683680,resistance_gene,ant(3'')-i,ant (3 '') -i,other resistance determinant,,True
+36187911,disease,bacterial infection,Infections,other or unspecified infection,,True
+36187911,disease,urinary tract infection,CAUTIs,urinary tract infection,,True
+36187911,treatment,nalidixic acid,nalidixic acid,fluoroquinolone,susceptibility_profile,True
+36187911,treatment,trimethoprim-sulfamethoxazole,trimethoprim-sulfamethoxazole,sulfonamide/trimethoprim,susceptibility_profile,True
+36187911,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+36187911,pathogen,Escherichia coli,UPEC,,,True
+36187911,resistance_gene,NDM,bla NDM,class B metallo-beta-lactamase,,True
+36187911,resistance_gene,OXA-23,bla OXA-23,class D carbapenemase (OXA),,True
+36187911,resistance_gene,OXA-48-like,bla OXA-48,class D carbapenemase (OXA),,True
+35281457,disease,bacterial infection,infections,other or unspecified infection,,True
+35281457,treatment,colistin,colistin,polymyxin,therapy,True
+35281457,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35646740,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35646740,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35646740,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+35646740,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35646740,resistance_gene,tmexCD2-toprJ2,tmexCD2-toprJ2,other resistance determinant,,True
+35646740,resistance_gene,NDM,blaNDM-1,class B metallo-beta-lactamase,,True
+35646740,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+36619764,disease,colonization,colonization,colonization/carriage,,True
+36619764,treatment,ceftazidime-avibactam,ceftazidime/avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36619764,treatment,tigecycline,Tigecycline,tetracycline/glycylcycline,therapy,True
+36619764,treatment,polymyxin B,polymyxin B,polymyxin,therapy,True
+36619764,treatment,infection control,control measures,infection prevention/control,therapy,True
+36619764,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36619764,resistance_gene,KPC,bla KPC-2,class A carbapenemase,,True
+36619764,resistance_gene,NDM,bla NDM,class B metallo-beta-lactamase,,True
+36619764,resistance_gene,IMP,bla IMP,class B metallo-beta-lactamase,,True
+36619764,resistance_gene,OXA-48-like,bla OXA-48-like,class D carbapenemase (OXA),,True
+36683699,disease,bloodstream infection,bloodstream infections,bloodstream infection/sepsis,,True
+36683699,disease,hematological disease,hematological diseases,non-infectious condition,,True
+36683699,disease,hypoproteinemia,hypoproteinemia,non-infectious condition,,True
+36683699,disease,neutropenia,neutropenia,non-infectious condition,,True
+36683699,disease,septic shock,septic shock,bloodstream infection/sepsis,,True
+36683699,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+36683699,treatment,cephalosporin-beta-lactamase inhibitor,cephalosporin/β-lactamase inhibitors,beta-lactam/beta-lactamase inhibitor,therapy,True
+36683699,pathogen,Gram-negative bacteria,Gram-negative bacteria,,,True
+36118031,treatment,ceftazidime-avibactam,Ceftazidime/Avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36118031,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+36118031,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36118031,pathogen,Enterobacterales,Enterobacterales,,,True
+36118031,resistance_gene,KPC,bla KPC-2,class A carbapenemase,,True
+36304935,treatment,ceftolozane-tazobactam,ceftolozane/tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36304935,treatment,piperacillin-tazobactam,piperacillin/tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36304935,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+36304935,treatment,trimethoprim-sulfamethoxazole,trimethoprim/sulfamethoxazole,sulfonamide/trimethoprim,susceptibility_profile,True
+36304935,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36304935,treatment,gentamicin,gentamicin,aminoglycoside,susceptibility_profile,True
+36304935,treatment,cefepime,cefepime,cephalosporin,susceptibility_profile,True
+36304935,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36304935,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36304935,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36304935,treatment,ceftazidime-avibactam,Ceftazidime/avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36304935,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36304935,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+36304935,treatment,infection control,infection control,infection prevention/control,therapy,True
+36304935,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36304935,resistance_gene,NDM,bla NDM,class B metallo-beta-lactamase,,True
+36304935,resistance_gene,OXA-23,bla OXA-23,class D carbapenemase (OXA),,True
+36304935,resistance_gene,OXA-48-like,bla OXA-48,class D carbapenemase (OXA),,True
+36304935,resistance_gene,OXA-51,bla OXA-51,class D carbapenemase (OXA),,True
+36304935,resistance_gene,qnrA,qnrA,other resistance determinant,,True
+36304935,resistance_gene,qnrB,qnrB,other resistance determinant,,True
+36304935,resistance_gene,qnrS,qnrS,other resistance determinant,,True
+36304935,resistance_gene,mcr,MCR-1,other resistance determinant,,True
+35064528,disease,tuberculosis,tuberculosis,respiratory infection,,True
+35064528,disease,bacterial infection,infections,other or unspecified infection,,True
+35064528,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35064528,pathogen,Enterobacterales,Enterobacteriales,,,True
+34780264,disease,urinary tract infection,urinary tract,urinary tract infection,,True
+34780264,disease,bloodstream infection,bloodstream infections,bloodstream infection/sepsis,,True
+34780264,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,therapy,True
+34780264,pathogen,Escherichia coli,Escherichia coli,,,True
+34780264,resistance_gene,aac(6')-Ib-cr,aac(6')-Ib-cr,other resistance determinant,,True
+36324461,disease,bacterial meningitis,bacterial meningitis,central nervous system infection,,True
+36324461,disease,meningitis,meningitis,central nervous system infection,,True
+36324461,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34985981,disease,bacterial infection,infections,other or unspecified infection,,True
+34985981,treatment,carbapenem,Carbapenems,carbapenem,therapy,True
+34599280,disease,bacterial infection,infection,other or unspecified infection,,True
+34599280,pathogen,Enterobacterales,Enterobacterales,,,True
+35669117,disease,healthcare-associated infection,healthcare-associated infections,other or unspecified infection,,True
+35669117,disease,nosocomial pneumonia,nosocomial pneumonia,respiratory infection,,True
+35669117,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+35669117,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,therapy,True
+35669117,treatment,colistin,colistin,polymyxin,therapy,True
+35669117,treatment,plazomicin,plazomicin,aminoglycoside,therapy,True
+35669117,treatment,eravacycline,eravacycline,tetracycline/glycylcycline,therapy,True
+35669117,treatment,cefiderocol,cefiderocol,cephalosporin,therapy,True
+35669117,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35669117,treatment,ceftolozane-tazobactam,ceftolozane-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35669117,treatment,ceftazidime-tazobactam,ceftazidime-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35669117,treatment,meropenem-vaborbactam,meropenem-vaborbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35669117,pathogen,Enterobacterales,Enterobacterales,,,True
+35669117,pathogen,Acinetobacter baumannii,A. baumannii,,,True
+35669117,pathogen,Pseudomonas aeruginosa,P. aeruginosa,,,True
+35466635,disease,bacterial infection,infections,other or unspecified infection,,True
+35466635,disease,sepsis,septicaemia,bloodstream infection/sepsis,,True
+35466635,treatment,colistin,colistin,polymyxin,therapy,True
+35466635,treatment,polymyxin B,polymyxin B,polymyxin,therapy,True
+35466635,treatment,vancomycin,vancomycin,other antibiotic,therapy,True
+35466635,treatment,minocycline,minocycline,tetracycline/glycylcycline,susceptibility_profile,True
+35466635,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+35466635,treatment,ampicillin-sulbactam,Ampicillin-Sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35466635,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35466635,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35177183,disease,colonization,colonization,colonization/carriage,,True
+35177183,disease,bacterial infection,infection,other or unspecified infection,,True
+35177183,treatment,third-generation cephalosporin,third-generation cephalosporins,cephalosporin,therapy,True
+35177183,treatment,carbapenem,carbapenem antibiotics,carbapenem,therapy,True
+35177183,treatment,glycopeptide,glycopeptide antibiotics,tetracycline/glycylcycline,therapy,True
+35177183,treatment,beta-lactamase inhibitor,β-lactamase inhibitors,beta-lactam/beta-lactamase inhibitor,therapy,True
+35177183,treatment,antifungal,antifungal drugs,antifungal/antiviral,therapy,True
+35177183,treatment,aminoglycoside,aminoglycoside antibiotics,aminoglycoside,therapy,True
+35177183,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35071036,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35071036,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35071036,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+35071036,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+36211957,disease,urinary tract infection,urinary tract infections,urinary tract infection,,True
+36211957,disease,bacterial infection,infections,other or unspecified infection,,True
+36211957,treatment,imipenem-relebactam,imipenem-cilastatin/relebactam,antibiotic combination,therapy,True
+36211957,treatment,meropenem-vaborbactam,meropenem-vaborbactam,antibiotic combination,therapy,True
+34246322,disease,pneumonia,bacterial pneumonia,respiratory infection,,True
+34246322,disease,COVID-19,COVID-19,respiratory infection,,True
+35113948,treatment,ertapenem,ertapenem,carbapenem,susceptibility_profile,True
+35113948,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35573787,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35573787,resistance_gene,NDM,blaNDM-5,class B metallo-beta-lactamase,,True
+35573787,resistance_gene,OXA-48-like,blaOXA-232,class D carbapenemase (OXA),,True
+35573787,resistance_gene,rmpA2,rmpA2,other resistance determinant,,True
+35573787,resistance_gene,iutA,iutA,other resistance determinant,,True
+35573787,resistance_gene,iucABCD,iucABCD,other resistance determinant,,True
+35573787,resistance_gene,aadA2,aadA2,other resistance determinant,,True
+35573787,resistance_gene,armA,armA,other resistance determinant,,True
+35573787,resistance_gene,OXA-1,blaOXA-1,other resistance determinant,,True
+35573787,resistance_gene,msrE,msrE,other resistance determinant,,True
+35573787,resistance_gene,mphE,mphE,other resistance determinant,,True
+35573787,resistance_gene,sul1,sul1,other resistance determinant,,True
+35573787,resistance_gene,dfrA14,dfrA14,other resistance determinant,,True
+35880080,disease,bacterial infection,infections,other or unspecified infection,,True
+35880080,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35032310,disease,bloodstream infection,bloodstream infections,bloodstream infection/sepsis,,True
+35032310,disease,healthcare-associated infection,nosocomial infection,other or unspecified infection,,True
+35032310,disease,bacterial infection,infections,bloodstream infection/sepsis,,True
+35032310,treatment,cephalosporin,cephalosporins,cephalosporin,susceptibility_profile,True
+35032310,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+35032310,treatment,chloramphenicol,chloramphenicol,other antibiotic,susceptibility_profile,True
+35032310,treatment,trimethoprim-sulfamethoxazole,trimethoprim-sulfamethoxazole,sulfonamide/trimethoprim,susceptibility_profile,True
+35032310,treatment,amikacin,amikacin,aminoglycoside,therapy,True
+35032310,treatment,environmental cleaning,disinfection procedures,infection prevention/control,therapy,True
+35032310,treatment,hand hygiene,hand washing protocols,infection prevention/control,therapy,True
+35032310,pathogen,Pseudocitrobacter,Pseudocitrobacter,,,True
+35032310,pathogen,Pseudocitrobacter vendiensis,Pseudocitrobacter vendiensis,,,True
+35032310,resistance_gene,IMP,IMP-1,class B metallo-beta-lactamase,,True
+34053144,disease,respiratory disease,respiratory,non-infectious condition,,True
+34053144,disease,brain disease,brain,non-infectious condition,,True
+34053144,disease,digestive tract disease,digestive tract,non-infectious condition,,True
+34053144,disease,cardiovascular disease,cardiovascular,non-infectious condition,,True
+34053144,treatment,ceftazidime-avibactam,Ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34053144,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34053144,resistance_gene,KPC,KPC,class A carbapenemase,,True
+34053144,resistance_gene,NDM,NDM,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,OXA-48-like,OXA-48,class D carbapenemase (OXA),,True
+34053144,resistance_gene,VIM,VIM,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,IMP,IMP,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,CIM,CIM,other resistance determinant,,True
+34053144,resistance_gene,SPM,SPM,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,TMB,TMB,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,SMB,SMB,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,SIM,SIM,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,AIM,AIM,class B metallo-beta-lactamase,,True
+34053144,resistance_gene,DIM,DIM,class B metallo-beta-lactamase,,True
+34729951,disease,bacterial infection,infection,other or unspecified infection,,True
+34729951,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+34729951,treatment,doxycycline,doxycycline,tetracycline/glycylcycline,susceptibility_profile,True
+34729951,treatment,cefotaxime,cefotaxime,cephalosporin,susceptibility_profile,True
+34729951,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+34729951,pathogen,Escherichia coli,Escherichia coli,,,True
+35038926,disease,bacterial infection,human infections,other or unspecified infection,,True
+35038926,treatment,piperacillin-tazobactam,piperacillin-tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35038926,treatment,ertapenem,ertapenem,carbapenem,susceptibility_profile,True
+35038926,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35038926,pathogen,Bacteroides fragilis,Bacteroides fragilis group,,,True
+35038926,pathogen,Bacteroides vulgatus,B. vulgatus,,,True
+35038926,pathogen,Bacteroides thetaiotaomicron,B. thetaiotaomicron,,,True
+35038926,resistance_gene,CfiA,CfiA,other resistance determinant,,True
+35909953,treatment,polymyxin,polymyxins,polymyxin,therapy,True
+35909953,treatment,colistin,colistin,polymyxin,therapy,True
+35909953,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+35909953,pathogen,Enterobacterales,Enterobacteriales,,,True
+35909953,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35909953,resistance_gene,KPC,blaKPC,class A carbapenemase,,True
+35909953,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+35909953,resistance_gene,OXA-48-like,blaOXA-48-like,class D carbapenemase (OXA),,True
+35909953,resistance_gene,mcr,mcr,other resistance determinant,,True
+36420011,disease,bacterial infection,bacterial infections,other or unspecified infection,,True
+36420011,disease,healthcare-associated infection,hospital infections,other or unspecified infection,,True
+36420011,treatment,antibacterial drug,antibacterial drugs,other antibiotic,therapy,True
+36420011,treatment,antimicrobial drug,antimicrobial drug,other antibiotic,therapy,True
+36420011,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+36420011,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+36420011,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36420011,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36091556,disease,bloodstream infection,bloodstream infections,bloodstream infection/sepsis,,True
+36091556,disease,intra-abdominal infection,intra-abdominal infection,intra-abdominal infection,,True
+36091556,disease,colonization,colonization,colonization/carriage,,True
+36091556,treatment,meropenem,meropenem,carbapenem,therapy,True
+36091556,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+36091556,resistance_gene,KPC,KPC,class A carbapenemase,,True
+36091556,resistance_gene,OXA,OXA,other resistance determinant,,True
+36091556,resistance_gene,NDM,NDM,class B metallo-beta-lactamase,,True
+35174104,disease,bacterial infection,infections,other or unspecified infection,,True
+35174104,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34937518,treatment,plazomicin,plazomicin,aminoglycoside,therapy,True
+34937518,treatment,meropenem-vaborbactam,meropenem/vaborbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34937518,treatment,cefiderocol,cefiderocol,cephalosporin,therapy,True
+34937518,treatment,colistin,colistin,polymyxin,therapy,True
+34937518,pathogen,Enterobacterales,Enterobacterales,,,True
+34937518,pathogen,Acinetobacter,Acinetobacter spp.,,,True
+34937518,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35038616,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,therapy,True
+35038616,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35038616,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+35038616,resistance_gene,tetA,tet(A),other resistance determinant,,True
+35033191,disease,bacterial infection,infections,other or unspecified infection,,True
+35033191,disease,fever,fever,non-infectious condition,,True
+35033191,treatment,ampicillin-sulbactam,ampicillin/sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35033191,treatment,cefotaxime,cefotaxime,cephalosporin,susceptibility_profile,True
+35033191,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+35033191,treatment,cefepime,cefepime,cephalosporin,susceptibility_profile,True
+35033191,treatment,gentamicin,gentamicin,aminoglycoside,susceptibility_profile,True
+35033191,treatment,piperacillin-tazobactam,piperacillin/tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35033191,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35033191,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+35033191,pathogen,Candida,Candida species,,,True
+35033191,pathogen,Escherichia coli,Escherichia coli,,,True
+35033191,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35033191,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35033191,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35033191,resistance_gene,NDM,blaNDM-1,class B metallo-beta-lactamase,,True
+35033191,resistance_gene,OXA-51,blaOXA-51,class D carbapenemase (OXA),,True
+35033191,resistance_gene,TEM,TEM,other resistance determinant,,True
+35033191,resistance_gene,CTX-M,CTX-M-1 group,other resistance determinant,,True
+35033191,resistance_gene,SHV,SHV group,other resistance determinant,,True
+35281438,disease,healthcare-associated infection,healthcare associated infections,other or unspecified infection,,True
+35281438,disease,bacterial infection,infections,other or unspecified infection,,True
+35281438,disease,intra-abdominal infection,intra-abdominal infections,intra-abdominal infection,,True
+35281438,disease,pneumonia,pneumonia,respiratory infection,,True
+35281438,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35281438,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35281438,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35281438,pathogen,Enterobacterales,Enterobacterales,,,True
+35281438,pathogen,Klebsiella,Klebsiella spp.,,,True
+35444955,disease,meningitis,meningitis,central nervous system infection,,True
+35444955,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35444955,treatment,external ventricular drainage,external ventricular drainage (EVD),other non-antibiotic therapy,therapy,True
+35444955,treatment,antibiotic prophylaxis,antibiotic prophylaxis (AP),infection prevention/control,therapy,True
+35444955,treatment,antibiotic empirical therapy,antibiotic empirical therapy (AET),other antibiotic,therapy,True
+35444955,treatment,antibiotic definitive therapy,antibiotic definitive therapy (ADT),other antibiotic,therapy,True
+35444955,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35444955,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35444955,resistance_gene,KPC,blaKPC,class A carbapenemase,,True
+34991499,disease,respiratory infection,respiratory tract infections,respiratory infection,,True
+34991499,disease,bloodstream infection,bloodstream infections,bloodstream infection/sepsis,,True
+34991499,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36107878,disease,urinary tract infection,Urinary tract infection,urinary tract infection,,True
+36107878,treatment,penicillin,penicillin,penicillin,susceptibility_profile,True
+36107878,treatment,macrolide,macrolide,other antibiotic,susceptibility_profile,True
+36107878,treatment,third-generation cephalosporin,third-generation cephalosporins,cephalosporin,susceptibility_profile,True
+36107878,treatment,fluoroquinolone,fluoroquinolones,fluoroquinolone,susceptibility_profile,True
+36107878,treatment,carbapenem,carbapenem,carbapenem,susceptibility_profile,True
+36107878,pathogen,Escherichia coli,Escherichia coli,,,True
+36107878,pathogen,Streptococcus,Streptococcus spp.,,,True
+36107878,pathogen,Klebsiella,Klebsiella spp.,,,True
+36107878,pathogen,Enterococcus,Enterococcus spp.,,,True
+36107878,pathogen,Pseudomonas,Pseudomonas spp.,,,True
+36107878,pathogen,coagulase-negative staphylococci,coagulase-negative Staphylococcus spp.,,,True
+36107878,pathogen,Gram-negative bacteria,Gram-negative,,,True
+36107878,pathogen,Gram-positive bacteria,Gram-positive,,,True
+35865821,disease,healthcare-associated infection,Healthcare-associated infections,other or unspecified infection,,True
+35865821,disease,bacterial infection,infection,other or unspecified infection,,True
+35865821,disease,colonization,colonization,colonization/carriage,,True
+35865821,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35865821,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35865821,resistance_gene,KPC,bla KPC,class A carbapenemase,,True
+35087768,disease,bacterial infection,infection,other or unspecified infection,,True
+35087768,disease,respiratory failure,respiratory failure,non-infectious condition,,True
+35087768,treatment,ceftazidime-avibactam,Ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35087768,treatment,fosfomycin,fosfomycin,fosfomycin,therapy,True
+35087768,treatment,amikacin,amikacin,aminoglycoside,therapy,True
+35087768,treatment,tigecycline,Tigecycline,tetracycline/glycylcycline,therapy,True
+35087768,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35063032,disease,COVID-19,Coronavirus 2019 (COVID-19),respiratory infection,,True
+35063032,treatment,personal protective equipment,personal protective equipment (PPE),infection prevention/control,therapy,True
+35063032,treatment,hand hygiene,hand hygiene,infection prevention/control,therapy,True
+35063032,treatment,environmental cleaning,environmental cleaning/disinfection,infection prevention/control,therapy,True
+35063032,treatment,patient screening,patient screening,infection prevention/control,therapy,True
+35063032,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35063032,pathogen,Candida auris,Candida auris,,,True
+35063032,resistance_gene,OXA-23,OXA-23,class D carbapenemase (OXA),,True
+35141168,disease,bacterial infection,infections,other or unspecified infection,,True
+35141168,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35795185,disease,bacterial infection,co-infection,other or unspecified infection,,True
+35795185,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,therapy,True
+35795185,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35795185,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35795185,resistance_gene,KPC,KPC,class A carbapenemase,,True
+35031392,disease,healthcare-associated infection,Healthcare-associated infections,other or unspecified infection,,True
+35966239,disease,enteritis,Salmonella enteritis,other or unspecified infection,,True
+35966239,disease,bacterial infection,Salmonella infection,other or unspecified infection,,True
+35966239,disease,food poisoning,Salmonella enteritidis food poisoning,other or unspecified infection,,True
+35966239,treatment,imipenem,imipenem,carbapenem,therapy,True
+35966239,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35966239,treatment,piperacillin,piperacillin,penicillin,therapy,True
+35966239,treatment,cefoperazone,cefoperazone,cephalosporin,susceptibility_profile,True
+35966239,treatment,trimethoprim-sulfamethoxazole,compound trimethoprim,sulfonamide/trimethoprim,susceptibility_profile,True
+35966239,treatment,chloramphenicol,chloramphenicol,other antibiotic,susceptibility_profile,True
+35966239,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+35966239,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+35966239,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+35966239,treatment,cefotaxime,cefotaxime,cephalosporin,susceptibility_profile,True
+35966239,treatment,cefpiramide,cefpiramide,cephalosporin,susceptibility_profile,True
+35966239,treatment,penicillin,penicillin,penicillin,susceptibility_profile,True
+35966239,treatment,erythromycin,erythromycin,other antibiotic,susceptibility_profile,True
+35966239,treatment,cephalosporin,cephalosporins,cephalosporin,therapy,True
+35966239,treatment,amoxicillin-clavulanic acid,amoxicillin and potassium clavulanate,beta-lactam/beta-lactamase inhibitor,therapy,True
+35966239,treatment,tazobactam,tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35966239,pathogen,Salmonella,Salmonella,,,True
+35966239,pathogen,Salmonella enteritidis,Salmonella enteritidis,,,True
+34979901,pathogen,Klebsiella,Klebsiella,,,True
+34979901,resistance_gene,KPC,blaKPC,class A carbapenemase,,True
+34979901,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+36275019,disease,bacterial infection,infection,other or unspecified infection,,True
+36275019,disease,hepatocellular carcinoma,hepatocellular carcinoma (HCC),non-infectious condition,,True
+36275019,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+33775602,disease,airway infection,airway infection,respiratory infection,,True
+33775602,disease,bacterial infection,infection,other or unspecified infection,,True
+33775602,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36276648,disease,nontuberculous mycobacteria infection,NTM infections,other or unspecified infection,,True
+36276648,treatment,levofloxacin,Levofloxacin,fluoroquinolone,therapy,True
+36276648,treatment,rifabutin,Rifabutin,other antibiotic,therapy,True
+36276648,treatment,meropenem,Meropenem,carbapenem,therapy,True
+36276648,treatment,amikacin,Amikacin,aminoglycoside,therapy,True
+36276648,treatment,levofloxacin-meropenem-rifabutin,LVX/RFB/MEM,antibiotic combination,therapy,False
+36276648,pathogen,Mycobacterium abscessus,Mycobacterium abscessus,,,True
+35155355,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35155355,resistance_gene,KPC,bla KPC-2,class A carbapenemase,,True
+35155355,resistance_gene,SHV,bla SHV-182,other resistance determinant,,True
+35370471,disease,bacterial infection,infectious diseases,other or unspecified infection,,True
+35370471,disease,sepsis,septicemia,bloodstream infection/sepsis,,True
+35370471,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35265537,disease,bacterial infection,infected,other or unspecified infection,,True
+35265537,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35265537,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+35265537,resistance_gene,OXA-23,blaOXA-23,class D carbapenemase (OXA),,True
+35265537,resistance_gene,NDM,blaNDM-1,class B metallo-beta-lactamase,,True
+35265537,resistance_gene,IMP,blaIMP-4,class B metallo-beta-lactamase,,True
+36262997,disease,bacterial pneumonia,bacterial pneumonia,respiratory infection,,True
+36262997,treatment,piperacillin-tazobactam,piperacillin/tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36262997,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+36262997,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36262997,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+36262997,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36262997,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36262997,treatment,gentamicin,gentamicin,aminoglycoside,susceptibility_profile,True
+36262997,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+36262997,treatment,cefoperazone-sulbactam,cefoperazone/sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36262997,treatment,penicillin,penicillin,penicillin,susceptibility_profile,True
+36262997,treatment,azithromycin,azithromycin,other antibiotic,susceptibility_profile,True
+36262997,treatment,amoxicillin,amoxicillin,penicillin,susceptibility_profile,True
+36262997,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36262997,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36262997,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36262997,pathogen,Escherichia coli,Escherichia coli,,,True
+35223201,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35223201,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35223201,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+35223201,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35223201,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35223201,resistance_gene,OXA-48-like,blaOXA-48,class D carbapenemase (OXA),,True
+35223201,resistance_gene,VIM,blaVIM,class B metallo-beta-lactamase,,True
+35223201,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+36683683,treatment,cephalosporin,cephalosporins,cephalosporin,susceptibility_profile,True
+36683683,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+36683683,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36683683,pathogen,Citrobacter,Citrobacter,,,True
+36683683,pathogen,Citrobacter sedlakii,Citrobacter sedlakii,,,True
+36683683,pathogen,Citrobacter amalonaticus,Citrobacter amalonaticus,,,True
+36683683,pathogen,Escherichia coli,Escherichia coli,,,True
+36683683,resistance_gene,mcr,mcr-3.5,other resistance determinant,,True
+34651282,disease,lower respiratory tract infection,lower respiratory tract infections,respiratory infection,,True
+34780269,disease,bacterial infection,infections,other or unspecified infection,,True
+34780269,treatment,ceftolozane-tazobactam,Ceftolozane/tazbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34780269,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+34932447,disease,colonization,colonization,colonization/carriage,,True
+34932447,disease,bacterial infection,infection,other or unspecified infection,,True
+34932447,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+34932447,resistance_gene,VIM,VIM,class B metallo-beta-lactamase,,True
+34755594,disease,healthcare-associated infection,Healthcare associated infections,other or unspecified infection,,True
+34755594,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34755594,resistance_gene,KPC,blaKPC-3,class A carbapenemase,,True
+36569199,treatment,fecal microbiota transplantation,fecal microbiota transplantation,other non-antibiotic therapy,therapy,True
+36569199,treatment,decolonization,decolonization,infection prevention/control,therapy,True
+36569199,treatment,infection control,infection control measures,infection prevention/control,therapy,True
+36569199,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+36569199,pathogen,Citrobacter freundii,Citrobacter freundii,,,True
+36569199,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+36569199,pathogen,Enterobacter hormaechei,E. hormaechei,,,True
+36569199,resistance_gene,OXA-48-like,OXA-48,class D carbapenemase (OXA),,True
+35093183,disease,bacterial infection,severe infections,other or unspecified infection,,True
+35093183,disease,colonization,decolonisation,colonization/carriage,,True
+35093183,treatment,vancomycin,vancomycin,other antibiotic,susceptibility_profile,True
+35093183,treatment,fecal microbiota transplantation,Faecal microbiota transplantation,other non-antibiotic therapy,therapy,True
+35093183,treatment,antibiotic,antibiotics,other antibiotic,therapy,True
+35093183,pathogen,Enterococcus,enterococci,,,True
+35093183,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35093183,resistance_gene,VanA,VanA,other resistance determinant,,True
+35093183,resistance_gene,KPC,blaKPC,class A carbapenemase,,True
+35093183,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+35093183,resistance_gene,OXA,blaOXA,other resistance determinant,,True
+36683697,disease,bacterial infection,infections,other or unspecified infection,,True
+36683697,treatment,ceftazidime-avibactam,Ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36683697,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36683697,treatment,cephalosporin,extended-spectrum cephalosporins,cephalosporin,susceptibility_profile,True
+36683697,treatment,aztreonam,aztreonam,monobactam,susceptibility_profile,True
+36683697,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36683697,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36683697,treatment,fosfomycin,fosfomycin,fosfomycin,susceptibility_profile,True
+36683697,treatment,meropenem-vaborbactam,meropenem/vaborbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36683697,treatment,cefiderocol,cefiderocol,cephalosporin,susceptibility_profile,True
+36683697,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36683697,resistance_gene,KPC,bla KPC-3,class A carbapenemase,,True
+36683697,resistance_gene,SHV,bla SHV28-45-55-100-106-187-205-212,other resistance determinant,,True
+36683697,resistance_gene,OXA-1,bla OXA1-9-48,other resistance determinant,,True
+36683697,resistance_gene,TEM,bla TEM-181,other resistance determinant,,True
+36683697,resistance_gene,CTX-M,bla CTX-M-15,other resistance determinant,,True
+36683697,resistance_gene,OXA-9,bla OXA-9,other resistance determinant,,True
+36683697,resistance_gene,OXA-48-like,bla OXA48,class D carbapenemase (OXA),,True
+36605127,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36605127,resistance_gene,OXA-48-like,bla OXA-48-like,class D carbapenemase (OXA),,True
+36034705,disease,bloodstream infection,bloodstream infection,bloodstream infection/sepsis,,True
+36034705,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36034705,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36034705,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36034705,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36034705,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36034705,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+36034705,pathogen,Acinetobacter pittii,Acinetobacter pittii,,,True
+36034705,resistance_gene,NDM,NDM-1,class B metallo-beta-lactamase,,True
+36034705,resistance_gene,OXA-820,OXA-820,other resistance determinant,,True
+36105148,disease,pneumonia,pneumonia,respiratory infection,,True
+36105148,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36105148,resistance_gene,rmpA,prmpA,other resistance determinant,,True
+36105148,resistance_gene,rmpA2,prmpA2,other resistance determinant,,True
+36105148,resistance_gene,iucA,iucA,other resistance determinant,,True
+36105148,resistance_gene,iroB,iroB,other resistance determinant,,True
+36105148,resistance_gene,peg344,peg344,other resistance determinant,,True
+36105148,resistance_gene,KPC,KPC-2,class A carbapenemase,,True
+35055040,disease,peritonitis,peritonitis,intra-abdominal infection,,True
+35055040,treatment,antibiotic,antibiotic,other antibiotic,therapy,True
+35055040,treatment,human amniotic mesenchymal stromal cell,Human amniotic mesenchymal stromal cells,other non-antibiotic therapy,therapy,True
+35055040,pathogen,Enterobacterales,Enterobacterales,,,True
+35127562,disease,healthcare-associated infection,healthcare-associated infections,other or unspecified infection,,True
+35127562,disease,bacterial infection,infections,other or unspecified infection,,True
+35127562,treatment,durlobactam,Durlobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35127562,treatment,sulbactam,sulbactam,penicillin,therapy,True
+35127562,treatment,sulbactam-durlobactam,sulbactam-durlobactam,antibiotic combination,therapy,True
+35127562,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+35127562,treatment,minocycline,minocycline,tetracycline/glycylcycline,susceptibility_profile,True
+35127562,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35127562,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35127562,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+35127562,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35309213,disease,bacterial infection,infections,other or unspecified infection,,True
+35309213,disease,cardiovascular disease,Cardiovascular disease,non-infectious condition,,True
+35309213,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35309213,treatment,imipenem-avibactam,imipenem-avibactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35309213,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,therapy,True
+35309213,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+35309213,treatment,cefoperazone-sulbactam,Cefoperazone-Sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35309213,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+35309213,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35309213,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35309213,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+36004330,disease,urinary tract infection,urinary tract infections,urinary tract infection,,True
+36004330,disease,complicated urinary tract infection,cUTIs,urinary tract infection,,True
+36004330,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36004330,resistance_gene,KPC,bla KPC-2,class A carbapenemase,,True
+36238282,treatment,carbapenem,carbapenem,carbapenem,susceptibility_profile,True
+36238282,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36238282,treatment,sulbactam,sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36238282,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36531258,disease,urinary tract infection,Urinary tract infection,urinary tract infection,,True
+36531258,disease,urosepsis,urosepsis,bloodstream infection/sepsis,,True
+36531258,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36531258,treatment,norfloxacin,norfloxacin,fluoroquinolone,susceptibility_profile,True
+36531258,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+36531258,treatment,nitrofurantoin,Nitrofurantoin,fosfomycin,therapy,True
+36531258,treatment,piperacillin,piperacillin,penicillin,therapy,True
+36531258,treatment,tazobactam,tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36531258,treatment,cefoperazone-sulbactam,cefaperazone sulbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36531258,treatment,aminoglycoside,aminoglycosides,aminoglycoside,therapy,True
+36531258,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+36531258,treatment,fosfomycin,fosfomycin,fosfomycin,therapy,True
+36531258,pathogen,Escherichia coli,E. coli,,,True
+36531258,resistance_gene,hlyA,hlyA,other resistance determinant,,True
+35802735,disease,bacterial infection,infections,other or unspecified infection,,True
+35802735,disease,colonization,carriage,colonization/carriage,,True
+35802735,treatment,carbapenem,Carbapenems,carbapenem,therapy,True
+35802735,treatment,ertapenem,ertapenem,carbapenem,therapy,True
+35802735,pathogen,Gram-negative bacteria,Gram-negative bacteria,,,True
+35802735,pathogen,Enterobacterales,Enterobacterales,,,True
+35802735,pathogen,Escherichia coli,Escherichia coli,,,True
+35802735,resistance_gene,NDM,bla-NDM-5,class B metallo-beta-lactamase,,True
+35802735,resistance_gene,OXA-48-like,blaOXA-181,class D carbapenemase (OXA),,True
+35402313,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35402313,treatment,ertapenem,ertapenem,carbapenem,therapy,True
+35402313,treatment,anti-pseudomonal carbapenem,anti-pseudomonal carbapenems,carbapenem,therapy,True
+36159637,pathogen,Enterobacterales,Enterobacterales,,,True
+36159637,pathogen,Bacteria,bacteria,,,True
+36159637,pathogen,Escherichia coli,Escherichia coli,,,True
+36159637,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36159637,resistance_gene,OXA-48-like,OXA-181,class D carbapenemase (OXA),,True
+36159637,resistance_gene,qnrS1,qnrS1,other resistance determinant,,True
+36378693,disease,cervicitis,cervicitis,other or unspecified infection,,True
+36378693,treatment,vancomycin,Vancomycin,other antibiotic,susceptibility_profile,True
+36378693,treatment,third-generation cephalosporin,third-generation cephalosporins,cephalosporin,susceptibility_profile,True
+36378693,pathogen,Escherichia coli,Escherichia coli,,,True
+36378693,pathogen,Enterobacter,Enterobacter spp.,,,True
+36378693,pathogen,Klebsiella,Klebsiella spp.,,,True
+36378693,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+36378693,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36378693,pathogen,Enterococcus faecalis,Enterococcus faecalis,,,True
+36378693,pathogen,Enterococcus,enterococci,,,True
+36378693,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+36378693,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+34044150,treatment,ceftazidime-avibactam,ceftazidime/avibactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+34044150,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34044150,resistance_gene,KPC,KPC)-2,class A carbapenemase,,True
+34044150,resistance_gene,CMY,blaCMY-172,other resistance determinant,,True
+35811669,disease,bloodstream infection,bloodstream infection,bloodstream infection/sepsis,,True
+35811669,treatment,aztreonam-avibactam,Aztreonam/avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35811669,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35811669,pathogen,Enterobacterales,Enterobacterales,,,True
+35811669,resistance_gene,KPC,blaKPC,class A carbapenemase,,True
+36569203,disease,myasthenia gravis,myasthenia gravis,non-infectious condition,,True
+36569203,disease,pneumonia,pneumonia,respiratory infection,,True
+36569203,treatment,ampicillin,ampicillin,penicillin,therapy,True
+36569203,treatment,trimethoprim-sulfamethoxazole,sulfamethoxazole-trimethoprim,sulfonamide/trimethoprim,therapy,True
+36569203,treatment,piperacillin,piperacillin,penicillin,therapy,True
+36569203,treatment,cefoperazone,cefoperazone,cephalosporin,therapy,True
+36569203,treatment,ceftazidime,ceftazidime,cephalosporin,therapy,True
+36569203,treatment,cefepime,cefepime,cephalosporin,therapy,True
+36569203,pathogen,Epstein-Barr virus,Epstein-Barr virus,,,True
+36569203,pathogen,Cytomegalovirus,cytomegalovirus,,,True
+35014866,pathogen,Escherichia coli,Escherichia coli,,,True
+35014866,pathogen,Enterobacterales,Enterobacterales,,,True
+35014866,resistance_gene,OXA-48-like,blaOXA-48-like,class D carbapenemase (OXA),,True
+35014866,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+34193664,disease,bacteremia,bacteremia,bloodstream infection/sepsis,,True
+34193664,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+34193664,pathogen,Enterobacter cloacae complex,Enterobacter cloacae complex,,,True
+34193664,pathogen,Enterobacter roggenkampii,E. roggenkampii,,,True
+34193664,pathogen,Enterobacter asburiae,E. asburiae,,,True
+34193664,pathogen,Enterobacter bugandensis,E. bugandensis,,,True
+34193664,pathogen,Enterobacter hormaechei,E. hormaechei,,,True
+34193664,resistance_gene,ampC,ampC,other resistance determinant,,True
+34193664,resistance_gene,ompC,ompC,other resistance determinant,,True
+34193664,resistance_gene,ompF,ompF,other resistance determinant,,True
+34193664,resistance_gene,ampD,ampD,other resistance determinant,,True
+34193664,resistance_gene,ampR,ampR,other resistance determinant,,True
+35113884,disease,healthcare-associated infection,Healthcare-associated infections,other or unspecified infection,,True
+35113884,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35113884,pathogen,Ebola virus,Ebola,,,True
+35113884,pathogen,Middle East respiratory syndrome coronavirus,MERS,,,True
+35113884,pathogen,SARS-CoV-2,COVID-19,,,True
+35113884,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35522809,disease,bacterial infection,infected,other or unspecified infection,,True
+35522809,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35037617,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36129086,disease,tubo-ovarian infection,tubo-ovarian infections,intra-abdominal infection,,True
+36129086,disease,salpingitis,Salpingitis,intra-abdominal infection,,True
+36129086,disease,oophoritis,Oophoritis,intra-abdominal infection,,True
+36129086,disease,tubo-ovarian abscess,tubo-ovarian abscess,intra-abdominal infection,,True
+36129086,treatment,vancomycin,vancomycin,other antibiotic,susceptibility_profile,True
+36129086,pathogen,Escherichia coli,Escherichia coli,,,True
+36129086,pathogen,Enterobacter,Enterobacter spp.,,,True
+36129086,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36129086,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+36129086,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36129086,pathogen,Enterococcus faecalis,Enterococcus faecalis,,,True
+36129086,pathogen,Proteus mirabilis,Proteus mirabilis,,,True
+36129086,pathogen,Streptococcus,Streptococcus spp.,,,True
+36129086,pathogen,Staphylococcus epidermidis,Staphylococcus epidermidis,,,True
+36129086,pathogen,Acinetobacter,Acinetibacter spp.,,,True
+35019772,disease,nosocomial outbreak,nosocomial outbreaks,other or unspecified infection,,True
+35019772,disease,community-acquired infection,community-acquired infections,other or unspecified infection,,True
+35019772,pathogen,Enterobacterales,Enterobacterales,,,True
+35019772,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35019772,pathogen,Escherichia coli,Escherichia coli,,,True
+35019772,resistance_gene,IMP,blaIMP-8,class B metallo-beta-lactamase,,True
+35019772,resistance_gene,KPC,KPC-2,class A carbapenemase,,True
+35019772,resistance_gene,OXA-48-like,OXA-48-like,class D carbapenemase (OXA),,True
+33984488,disease,pneumonia,hospital-acquired pneumonia,respiratory infection,,True
+33984488,disease,bloodstream infection,bloodstream infections,bloodstream infection/sepsis,,True
+33984488,disease,urinary tract infection,urinary tract infections,urinary tract infection,,True
+33984488,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35402310,disease,bacterial infection,infection,other or unspecified infection,,True
+35402310,treatment,dialysis,dialysis,other non-antibiotic therapy,therapy,True
+35402310,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+35108608,disease,acute kidney injury,acute kidney injury,other or unspecified infection,,True
+35108608,treatment,polymyxin B,polymyxin B,polymyxin,therapy,True
+35846751,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,therapy,True
+35846751,treatment,aminoglycoside,aminoglycosides,aminoglycoside,therapy,True
+35846751,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34636363,disease,bacterial infection,invasive infection,other or unspecified infection,,True
+34636363,disease,colonization,Intestinal colonisation,colonization/carriage,,True
+34636363,disease,bloodstream infection,bloodstream,bloodstream infection/sepsis,,True
+34636363,disease,urinary tract infection,urinary tract infections,urinary tract infection,,True
+34636363,treatment,fecal microbiota transplantation,faecal microbiota transplantation,other non-antibiotic therapy,therapy,True
+34636363,treatment,decolonization,decolonisation,infection prevention/control,therapy,True
+34636363,treatment,antibiotic,antibiotics,other antibiotic,therapy,True
+34636363,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+34636363,pathogen,Enterococcus,vancomycin-resistant Enterococcus,,,True
+36111719,disease,bacterial infection,infection,other or unspecified infection,,True
+36111719,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+36111719,treatment,antibiotic,antibiotic,other antibiotic,therapy,True
+36111719,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34801753,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+34801753,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+34801753,resistance_gene,ADC,blaADC,other resistance determinant,,True
+34801753,resistance_gene,OXA-23,blaOXA-23,class D carbapenemase (OXA),,True
+36246982,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36246982,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36246982,treatment,erythromycin,erythromycin,other antibiotic,susceptibility_profile,True
+36246982,treatment,gentamicin,gentamicin,aminoglycoside,susceptibility_profile,True
+36246982,treatment,chloramphenicol,chloramphenicol,other antibiotic,susceptibility_profile,True
+36246982,treatment,enrofloxacin,enrofloxacin,fluoroquinolone,susceptibility_profile,True
+36246982,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36246982,resistance_gene,TEM,blaTEM,other resistance determinant,,True
+36246982,resistance_gene,CTX-M,blaCTX-M,other resistance determinant,,True
+36246982,resistance_gene,SHV,blaSHV,other resistance determinant,,True
+35372195,disease,colonization,colonization,colonization/carriage,,True
+35372195,disease,skin and subcutaneous tissue infection,skin/subcutaneous tissue,skin/soft tissue/bone infection,,True
+35372195,disease,bacterial infection,infectious/parasitic disease,other or unspecified infection,,True
+35372195,treatment,vancomycin,Vancomycin,tetracycline/glycylcycline,susceptibility_profile,True
+35372195,treatment,isolation precaution,isolation precaution,infection prevention/control,therapy,True
+35372195,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35372195,pathogen,Enterococcus,Enterococci,,,True
+35372195,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35085791,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35085791,resistance_gene,OXA-48-like,blaOXA-48,class D carbapenemase (OXA),,True
+35085791,resistance_gene,KPC,blaKPC-3,class A carbapenemase,,True
+35811668,disease,pneumonia,pneumonia,respiratory infection,,True
+35811668,disease,community-acquired pneumonia,community-acquired pneumonia (CAP),respiratory infection,,True
+35811668,disease,nosocomial pneumonia,nosocomial pneumonia,respiratory infection,,True
+35811668,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35051212,disease,bacterial infection,infections,other or unspecified infection,,True
+35051212,disease,colonization,colonized,colonization/carriage,,True
+35051212,treatment,aminopenicillin,aminopenicillins,penicillin,therapy,True
+35051212,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+35051212,treatment,cephalosporin,cephalosporins,cephalosporin,therapy,True
+35051212,treatment,fluoroquinolone,fluoroquinolones,fluoroquinolone,therapy,True
+35051212,pathogen,Enterobacterales,Enterobacterales,,,True
+35051212,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35051212,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+36250056,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36250056,treatment,ertapenem,ertapenem,carbapenem,susceptibility_profile,True
+36250056,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36250056,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36250056,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36250056,resistance_gene,OXA-48-like,OXA-232,class D carbapenemase (OXA),,True
+36250056,resistance_gene,CTX-M,bla CTX-M-15,other resistance determinant,,True
+34673293,treatment,ceftazidime-avibactam,Ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34673293,treatment,ceftolozane-tazobactam,ceftolozane-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34673293,treatment,minocycline,Minocycline,tetracycline/glycylcycline,therapy,True
+34673293,treatment,trimethoprim-sulfamethoxazole,trimethoprim-sulfamethoxazole,sulfonamide/trimethoprim,therapy,True
+34673293,treatment,meropenem-vaborbactam,meropenem-vaborbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34673293,pathogen,Gram-negative bacteria,Gram-negative bacteria,,,True
+34673293,pathogen,Pseudomonas aeruginosa,P. aeruginosa,,,True
+34673293,pathogen,Stenotrophomonas maltophilia,S. maltophilia,,,True
+34673293,pathogen,Acinetobacter baumannii,A. baumannii,,,True
+34673293,pathogen,Enterobacterales,Enterobacterales,,,True
+36439236,disease,healthcare-associated infection,nosocomial infections,other or unspecified infection,,True
+36439236,disease,colonization,colonized,colonization/carriage,,True
+36439236,disease,bacterial infection,infecting,other or unspecified infection,,True
+36439236,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36439236,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36439236,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+36439236,pathogen,Enterobacter hormaechei,Enterobacter hormaechei,,,True
+36439236,resistance_gene,KPC,bla KPC-2,class A carbapenemase,,True
+36189355,disease,bacteremia,bacteremia,bloodstream infection/sepsis,,True
+36189355,disease,shock,shock,other or unspecified infection,,True
+36189355,disease,congestive heart failure,congestive heart failure,non-infectious condition,,True
+36189355,disease,hematological malignancy,hematological malignancy,non-infectious condition,,True
+36189355,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+33975010,disease,bacterial infection,infections,other or unspecified infection,,True
+33975010,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+33975010,treatment,polymyxin,polymyxin,polymyxin,therapy,True
+35074014,disease,bloodstream infection,bloodstream infection,bloodstream infection/sepsis,,True
+35074014,pathogen,Escherichia coli,Escherichia coli,,,True
+35074014,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35074014,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35074014,pathogen,coagulase-negative staphylococci,coagulase-negative Staphylococci,,,True
+35074014,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+34815141,disease,respiratory infection,pulmonary infection,respiratory infection,,True
+34815141,disease,sepsis,sepsis,bloodstream infection/sepsis,,True
+34815141,disease,lung injury,lung injury,respiratory infection,,True
+34815141,disease,lymphocytopenia,Lymphocytopenia,non-infectious condition,,True
+34815141,treatment,corticosteroid,corticosteroid,other non-antibiotic therapy,therapy,True
+34815141,treatment,extracorporeal membrane oxygenation,extracorporeal membrane oxygenation,other non-antibiotic therapy,therapy,True
+34815141,treatment,invasive mechanical ventilation,invasive mechanical ventilation,other non-antibiotic therapy,therapy,True
+34815141,pathogen,SARS-CoV-2,2019-nCoV,,,True
+34815141,pathogen,Klebsiella pneumoniae,klebsiella pneumonia,,,True
+35909954,disease,urinary tract infection,urinary tract infection,urinary tract infection,,True
+35909954,pathogen,Chryseobacterium gallinarum,Chryseobacterium gallinarum,,,True
+35909954,pathogen,Chryseobacterium indologenes,C. indologenes,,,True
+35909954,pathogen,Chryseobacterium,Chryseobacterium,,,True
+34996351,disease,bacterial infection,infections,other or unspecified infection,,True
+34996351,disease,healthcare-associated infection,nosocomial infections,other or unspecified infection,,True
+34996351,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+34996351,resistance_gene,aph(3')-VI,aph(3')-VI,other resistance determinant,,True
+34996351,resistance_gene,armA,armA,other resistance determinant,,True
+34996351,resistance_gene,msrE,msr(E),other resistance determinant,,True
+34996351,resistance_gene,mphE,mph(E),other resistance determinant,,True
+34996351,resistance_gene,qnrS,qnrS,other resistance determinant,,True
+34996351,resistance_gene,sul2,sul2,other resistance determinant,,True
+34996351,resistance_gene,OXA-48-like,blaOXA-48,class D carbapenemase (OXA),,True
+34996351,resistance_gene,SHV,blaSHV-12,other resistance determinant,,True
+34996351,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+35007130,disease,bacterial infection,infected,other or unspecified infection,,True
+35007130,treatment,cefepime-taniborbactam,cefepime-taniborbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007130,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35007130,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007130,treatment,meropenem-vaborbactam,meropenem-vaborbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007130,treatment,imipenem-relebactam,imipenem-relebactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007130,treatment,ceftolozane-tazobactam,ceftolozane-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007130,treatment,piperacillin-tazobactam,piperacillin-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007130,pathogen,Enterobacterales,Enterobacterales,,,True
+35007130,pathogen,Pseudomonas,Pseudomonas,,,True
+35007130,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35007130,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+35007130,pathogen,Escherichia coli,Escherichia coli,,,True
+35007130,resistance_gene,KPC,KPC,class A carbapenemase,,True
+35007130,resistance_gene,VIM,VIM,class B metallo-beta-lactamase,,True
+35007130,resistance_gene,IMP,IMP,class B metallo-beta-lactamase,,True
+35007130,resistance_gene,NDM,NDM,class B metallo-beta-lactamase,,True
+35007130,resistance_gene,GES,GES,class A carbapenemase,,True
+35077517,disease,urinary tract infection,urinary tract infection,urinary tract infection,,True
+35077517,treatment,aminoglycoside,aminoglycosides,aminoglycoside,therapy,True
+35077517,treatment,nitrofurantoin,nitrofurantoin,other antibiotic,therapy,True
+35077517,pathogen,Escherichia coli,E. coli,,,True
+35077517,resistance_gene,OXA-48-like,blaOXA-48,class D carbapenemase (OXA),,True
+35077517,resistance_gene,PER,blaPER,other resistance determinant,,True
+35077517,resistance_gene,KPC,blaKPC,class A carbapenemase,,True
+35077517,resistance_gene,VEB,blaVEB,other resistance determinant,,True
+35077517,resistance_gene,VIM,blaVIM,class B metallo-beta-lactamase,,True
+36683677,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+36683677,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36683677,treatment,doripenem,doripenem,carbapenem,susceptibility_profile,True
+36683677,treatment,ampicillin-sulbactam,ampicillin/sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36683677,treatment,minocycline,minocycline,tetracycline/glycylcycline,susceptibility_profile,True
+36683677,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36683677,treatment,polymyxin B,polymyxin B,polymyxin,susceptibility_profile,True
+36683677,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36683677,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,susceptibility_profile,True
+36683677,treatment,gentamicin,gentamicin,aminoglycoside,susceptibility_profile,True
+36683677,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36683677,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+36683677,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+36683677,treatment,cefepime,cefepime,cephalosporin,susceptibility_profile,True
+36683677,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+36683677,treatment,trimethoprim-sulfamethoxazole,cotrimoxazole,sulfonamide/trimethoprim,susceptibility_profile,True
+36683677,treatment,piperacillin-tazobactam,piperacillin/tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36683677,treatment,meropenem-sulbactam,meropenem-sulbactam,antibiotic combination,therapy,True
+36683677,treatment,meropenem-colistin,meropenem-colistin,antibiotic combination,therapy,True
+36683677,treatment,polymyxin,polymyxins,polymyxin,therapy,True
+36683677,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36683677,resistance_gene,GES,bla GES,class A carbapenemase,,True
+36683677,resistance_gene,IMI,bla IMI/NMC-A,class A carbapenemase,,True
+36683677,resistance_gene,SME,bla SME,class A carbapenemase,,True
+36683677,resistance_gene,KPC,bla KPC,class A carbapenemase,,True
+36683677,resistance_gene,IMP,bla IMP,class B metallo-beta-lactamase,,True
+36683677,resistance_gene,VIM,bla VIM,class B metallo-beta-lactamase,,True
+36683677,resistance_gene,NDM,bla NDM,class B metallo-beta-lactamase,,True
+36683677,resistance_gene,OXA-51,bla OXA-51,class D carbapenemase (OXA),,True
+36683677,resistance_gene,OXA-23,bla OXA-23,class D carbapenemase (OXA),,True
+36683677,resistance_gene,OXA-58,bla OXA-58,class D carbapenemase (OXA),,True
+36544909,disease,bacterial infection,infections,other or unspecified infection,,True
+36544909,disease,COVID-19,COVID-19,respiratory infection,,True
+36544909,treatment,imipenem-relebactam,imipenem-cilastatin-relebactam,carbapenem,therapy,True
+36544909,treatment,cefiderocol,cefiderocol,cephalosporin,therapy,True
+36544909,treatment,ceftazidime-avibactam + aztreonam,ceftazidime-avibactam plus aztreonam,antibiotic combination,therapy,True
+36544909,treatment,aztreonam,aztreonam,monobactam,therapy,True
+36544909,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+36544909,pathogen,Enterobacterales,Enterobacterales,,,True
+36544909,pathogen,Pseudomonas aeruginosa,P. aeruginosa,,,True
+36544909,pathogen,Stenotrophomonas maltophilia,S. maltophilia,,,True
+36544909,pathogen,Acinetobacter baumannii,A. baumannii,,,True
+36544909,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+36544909,pathogen,Gram-negative bacteria,Gram-negative bacteria,,,True
+36439207,disease,severe acute pancreatitis,severe acute pancreatitis,non-infectious condition,,True
+36439207,disease,bacterial infection,infection,other or unspecified infection,,True
+36439207,disease,septic shock,septic shock,bloodstream infection/sepsis,,True
+36439207,pathogen,Gram-negative bacteria,Gram-negative bacilli,,,True
+35065356,disease,healthcare-associated infection,hospital-acquired infections,other or unspecified infection,,True
+35065356,pathogen,Enterobacterales,Enterobacterales,,,True
+35065356,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35065356,pathogen,Escherichia coli,Escherichia coli,,,True
+35065356,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+35065356,pathogen,Serratia marcescens,Serratia marcescens,,,True
+35065356,pathogen,Citrobacter freundii,Citrobacter freundii,,,True
+35065356,resistance_gene,KPC,KPC-2,class A carbapenemase,,True
+35065356,resistance_gene,NDM,NDM-5,class B metallo-beta-lactamase,,True
+36439230,disease,urinary tract infection,Catheter-related urinary tract infections,urinary tract infection,,True
+36439230,disease,urinary retention,urinary retention,other or unspecified infection,,True
+36439230,treatment,intermittent catheterization,Intermittent catheterization,other non-antibiotic therapy,therapy,True
+36439230,treatment,acupuncture,acupuncture,other non-antibiotic therapy,therapy,True
+36439230,treatment,pelvic floor muscle training,pelvic floor muscle training,other non-antibiotic therapy,therapy,True
+36439230,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34997148,treatment,imipenem,Imipenem,carbapenem,therapy,True
+34997148,treatment,fosfomycin,fosfomycin,fosfomycin,therapy,True
+34997148,pathogen,Acinetobacter baumannii,Acinetobacter calcoaceticus-baumannii,,,True
+34997148,pathogen,Acinetobacter pittii,A. pittii,,,True
+34997148,pathogen,Acinetobacter nosocomialis,A. nosocomialis,,,True
+35073757,disease,bacterial infection,infections,other or unspecified infection,,True
+35073757,disease,structural lung disease,structural lung disease,respiratory infection,,True
+35073757,disease,cystic fibrosis,cystic fibrosis,respiratory infection,,True
+35073757,treatment,durlobactam,durlobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35073757,treatment,amoxicillin,amoxicillin,penicillin,susceptibility_profile,True
+35073757,treatment,imipenem,imipenem,carbapenem,susceptibility_profile,True
+35073757,treatment,cefuroxime,cefuroxime,cephalosporin,susceptibility_profile,True
+35073757,treatment,cefuroxime-durlobactam-amoxicillin,CXM-DUR-AMOX,antibiotic combination,therapy,True
+35073757,treatment,imipenem-durlobactam-amoxicillin,IMI-DUR-AMOX,antibiotic combination,therapy,True
+35073757,pathogen,Mycobacterium abscessus,Mycobacterium abscessus,,,True
+34784543,disease,bacteremia,bacteremia,bloodstream infection/sepsis,,True
+34784543,disease,bacterial infection,infections,other or unspecified infection,,True
+34784543,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+34784543,pathogen,Enterococcus,Enterococcus spp.,,,True
+35017071,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35017071,resistance_gene,NDM,blaNDM-1,class B metallo-beta-lactamase,,True
+35017071,resistance_gene,OXA-48-like,blaOXA-48,class D carbapenemase (OXA),,True
+35767562,disease,healthcare-associated pneumonia,Healthcare-associated pneumonia,respiratory infection,,True
+35767562,disease,community-acquired pneumonia,community-acquired pneumonia,respiratory infection,,True
+35767562,disease,hospital-acquired pneumonia,hospital-acquired pneumonia,respiratory infection,,True
+35767562,disease,pneumonia,pneumonia,respiratory infection,,True
+35767562,disease,bacterial infection,infections,respiratory infection,,True
+35767562,treatment,beta-lactam,β-lactams,other antibiotic,therapy,True
+35767562,treatment,macrolide,macrolide,other antibiotic,therapy,True
+35767562,treatment,fluoroquinolone,fluoroquinolone,fluoroquinolone,therapy,True
+35767562,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+35767562,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35767562,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35767562,pathogen,Streptococcus pneumoniae,Streptococcus pneumoniae,,,True
+35767562,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35633330,disease,periodontal inflammatory disease,periodontal inflammatory diseases,skin/soft tissue/bone infection,,True
+35633330,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35633330,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+35633330,resistance_gene,OXA-48-like,blaOXA48-like,class D carbapenemase (OXA),,True
+35633330,resistance_gene,Tet-M,blaTet-M,other resistance determinant,,True
+35633330,resistance_gene,CTX-M,blaCTX-M,other resistance determinant,,True
+35012353,disease,ventilator-associated pneumonia,ventilator-associated pneumonia,respiratory infection,,True
+35012353,disease,COVID-19,COVID-19,respiratory infection,,True
+35012353,disease,bacterial infection,secondary infection,other or unspecified infection,,True
+35012353,disease,pulmonary infection,pulmonary infection,respiratory infection,,True
+35012353,treatment,pbt2,PBT2,other non-antibiotic therapy,therapy,True
+35012353,treatment,zinc,zinc,other non-antibiotic therapy,therapy,True
+35012353,treatment,tetracycline,tetracycline,tetracycline/glycylcycline,therapy,True
+35012353,treatment,doxycycline,doxycycline,tetracycline/glycylcycline,therapy,True
+35012353,treatment,tigecycline,tigecycline,tetracycline/glycylcycline,therapy,True
+35012353,treatment,pbt2 and zinc,PBT2 and zinc,antibiotic combination,therapy,True
+35012353,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35112586,disease,pneumonia,Pneumonia,respiratory infection,,True
+35112586,disease,community-acquired pneumonia,community-acquired pneumonia (CAP),respiratory infection,,True
+35112586,disease,lung cancer,lung cancer,non-infectious condition,,True
+35112586,pathogen,Gram-negative bacteria,gram-negative bacteria,,,True
+35112586,pathogen,Pseudomonas aeruginosa,P aeruginosa,,,True
+36590586,disease,bloodstream infection,Bloodstream infections,bloodstream infection/sepsis,,True
+36590586,treatment,penicillin,penicillins,penicillin,susceptibility_profile,True
+36590586,treatment,cephalosporin,cephalosporins,cephalosporin,susceptibility_profile,True
+36590586,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+36590586,treatment,cefepime,cefepime,cephalosporin,susceptibility_profile,True
+36590586,treatment,ampicillin-sulbactam,ampicillin-sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36590586,treatment,aztreonam,aztreonam,monobactam,susceptibility_profile,True
+36590586,treatment,beta-lactam-beta-lactamase inhibitor combination,β-lactam/β-lactamase inhibitor combinations,antibiotic combination,susceptibility_profile,True
+36590586,treatment,piperacillin-tazobactam,piperacillin-tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36590586,pathogen,Escherichia coli,Escherichia coli,,,True
+36590586,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36590586,pathogen,coagulase-negative staphylococci,coagulase-negative Staphylococci,,,True
+36590586,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+36590586,pathogen,Enterococcus,Enterococci,,,True
+36590586,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36531260,disease,bacterial infection,infections,other or unspecified infection,,True
+36531260,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36531260,treatment,ampicillin-sulbactam,ampicillin-sulbactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36531260,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36531260,treatment,meropenem + ampicillin-sulbactam,meropenem and ampicillin-sulbactam,antibiotic combination,therapy,True
+36531260,treatment,meropenem + amikacin,meropenem and amikacin,antibiotic combination,therapy,True
+36531260,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35298493,disease,bacterial infection,infection,other or unspecified infection,,True
+35298493,disease,colonization,fecal carriage,colonization/carriage,,True
+35298493,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+35298493,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+35298493,treatment,cefotaxime,cefotaxime,cephalosporin,susceptibility_profile,True
+35298493,treatment,clavulanic acid,clavulanic acid,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35298493,treatment,tetracycline,tetracycline,tetracycline/glycylcycline,susceptibility_profile,True
+35298493,treatment,meropenem,Meropenem,carbapenem,susceptibility_profile,True
+35298493,treatment,cefoxitin,cefoxitin,cephalosporin,susceptibility_profile,True
+35298493,treatment,antibiotic,Antibiotics,other antibiotic,therapy,True
+35298493,treatment,infection control,infection prevention measures,infection prevention/control,therapy,True
+35298493,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35298493,pathogen,Escherichia coli,E. coli,,,True
+35298493,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+35044197,disease,bacterial infection,infections,other or unspecified infection,,True
+35044197,treatment,amoxicillin,amoxicillin,penicillin,susceptibility_profile,True
+35044197,treatment,azithromycin,azithromycin,other antibiotic,susceptibility_profile,True
+35044197,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+35044197,treatment,cefixime,cefixime,cephalosporin,susceptibility_profile,True
+35044197,treatment,penicillin,penicillin,penicillin,therapy,True
+35044197,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35044197,treatment,quinolone,quinolones,fluoroquinolone,therapy,True
+35044197,pathogen,Escherichia coli,Escherichia coli,,,True
+35044197,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35044197,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35020724,disease,bacterial infection,infectious diseases,other or unspecified infection,,True
+35020724,disease,COVID-19,COVID-19,respiratory infection,,True
+35020724,disease,measles,measles,respiratory infection,,True
+35020724,disease,rotavirus infection,rotavirus,other or unspecified infection,,True
+35020724,disease,influenza,influenza,respiratory infection,,True
+35020724,disease,rubella,rubella,respiratory infection,,True
+35020724,disease,legionellosis,legionellosis,respiratory infection,,True
+35020724,disease,exanthema subitum,exanthema subitum,other or unspecified infection,,True
+35020724,treatment,wearing masks,wearing masks,infection prevention/control,therapy,True
+35020724,treatment,hand hygiene,hand washing,infection prevention/control,therapy,True
+35020724,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+36093198,disease,colonization,colonization,colonization/carriage,,True
+36093198,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+36093198,resistance_gene,NDM,bla NDM-1,class B metallo-beta-lactamase,,True
+35007134,disease,bacterial infection,infection,other or unspecified infection,,True
+35007134,disease,acute respiratory failure,acute respiratory failure,non-infectious condition,,True
+35007134,disease,shock,shock,non-infectious condition,,True
+35007134,disease,acute renal failure,acute renal failure,non-infectious condition,,True
+35007134,disease,liver disease,liver disease,non-infectious condition,,True
+35007134,treatment,fluoroquinolone,Fluoroquinolones,fluoroquinolone,therapy,True
+35007134,treatment,piperacillin-tazobactam,piperacillin-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35007134,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+35007134,treatment,tigecycline,Tigecycline,tetracycline/glycylcycline,therapy,True
+35007134,treatment,polymyxin,polymyxins,polymyxin,therapy,True
+35007134,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35148917,treatment,hand hygiene,hand hygiene,infection prevention/control,therapy,True
+35148917,treatment,dress code,dress code,infection prevention/control,therapy,True
+35148917,treatment,environmental cleaning,cleaning,infection prevention/control,therapy,True
+35148917,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35148917,resistance_gene,OXA-23,OXA-23,class D carbapenemase (OXA),,True
+34843862,disease,healthcare-associated infection,nosocomial infections,other or unspecified infection,,True
+34843862,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+34843862,resistance_gene,KPC,blaKPC-2,class A carbapenemase,,True
+35076335,disease,pneumonia,nosocomial pneumonia,respiratory infection,,True
+35076335,treatment,cefiderocol,cefiderocol,cephalosporin,therapy,True
+35076335,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+35076335,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35076335,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35076335,pathogen,Escherichia coli,Escherichia coli,,,True
+35076335,pathogen,Gram-negative bacteria,Gram-negative isolates,,,True
+35076335,resistance_gene,ACT,ACT-17,other resistance determinant,,True
+35076335,resistance_gene,OXA-23,OXA-23,class D carbapenemase (OXA),,True
+35076335,resistance_gene,PDC-30,PDC-30,other resistance determinant,,True
+35076335,resistance_gene,fiu,fiu,other resistance determinant,,True
+35076335,resistance_gene,cirA,cirA,other resistance determinant,,True
+35076335,resistance_gene,piuA/C,piuA/C,other resistance determinant,,True
+35076335,resistance_gene,pirA,pirA,other resistance determinant,,True
+35019685,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35019685,pathogen,Enterobacterales,Enterobacterales,,,True
+35019685,pathogen,Escherichia coli,Escherichia coli,,,True
+35019685,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35019685,resistance_gene,KPC,KPC-2,class A carbapenemase,,True
+35019685,resistance_gene,OXA-48-like,OXA-48,class D carbapenemase (OXA),,True
+35967851,disease,lung infection,lung infection,respiratory infection,,True
+35967851,disease,bacterial infection,P. aeruginosa infection,respiratory infection,,True
+35967851,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35967851,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35281440,disease,bacterial infection,bacterial co-infections,other or unspecified infection,,True
+35281440,disease,COVID-19,COVID-19,respiratory infection,,True
+35281440,disease,pneumonia,pneumonia,respiratory infection,,True
+35281440,treatment,meropenem,meropenem,carbapenem,therapy,True
+35281440,treatment,levofloxacin,levofloxacin,fluoroquinolone,therapy,True
+35281440,pathogen,SARS-CoV-2,SARS-CoV-2,,,True
+35281440,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35281440,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35019673,pathogen,Klebsiella variicola,Klebsiella variicola,,,True
+35019673,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35019673,resistance_gene,NDM,NDM-1,class B metallo-beta-lactamase,,True
+35019673,resistance_gene,IMP,IMP-4,class B metallo-beta-lactamase,,True
+36228013,disease,healthcare-associated infection,nosocomial infections,other or unspecified infection,,True
+36228013,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36228013,pathogen,Enterobacter,Enterobacter,,,True
+36228013,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35108579,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35108579,treatment,polymyxin,polymyxin,polymyxin,therapy,True
+35108579,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35503768,disease,colonization,carriage,colonization/carriage,,True
+35503768,treatment,cephalosporin,third- or fourth generation cephalosporins,cephalosporin,therapy,True
+35503768,treatment,piperacillin-tazobactam,piperacillin-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35503768,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+35503768,pathogen,Enterobacterales,Enterobacterales,,,True
+35503768,pathogen,Acinetobacter,Acinetobacter species,,,True
+35503768,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+36220029,disease,COVID-19,COVID-19,respiratory infection,,True
+36220029,disease,colonization,colonization,colonization/carriage,,True
+36220029,treatment,hand hygiene,hand hygiene,infection prevention/control,therapy,True
+36220029,treatment,environmental cleaning,environmental hygiene,infection prevention/control,therapy,True
+36220029,pathogen,Klebsiella,Klebsiellas,,,True
+36194564,disease,colonization,colonization,colonization/carriage,,True
+36194564,pathogen,Enterobacterales,Enterobacterales,,,True
+36194564,pathogen,Klebsiella pneumoniae,K. pneumoniae,,,True
+36194564,pathogen,Escherichia coli,E. coli,,,True
+36194564,pathogen,Klebsiella aerogenes,K aerogenes,,,True
+36194564,pathogen,Klebsiella variicola,K. variicola,,,True
+36194564,pathogen,Klebsiella oxytoca,K. oxytoca,,,True
+36194564,resistance_gene,NDM,blaNDM-1,class B metallo-beta-lactamase,,True
+35291367,disease,bacterial infection,Hospital acquired infections,other or unspecified infection,,True
+35291367,disease,gastrointestinal infection,gastrointestinal infections,other or unspecified infection,,True
+35291367,disease,bloodstream infection,blood stream infections,bloodstream infection/sepsis,,True
+35291367,disease,lower respiratory tract infection,lower respiratory tract infections,respiratory infection,,True
+35291367,pathogen,Klebsiella pneumoniae,Klebsiella Pneumoniae,,,True
+35291367,pathogen,Enterobacter cloacae,Enterobacter Cloacae,,,True
+35291367,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+35873176,treatment,colistin,colistin,polymyxin,therapy,True
+35873176,treatment,third-generation cephalosporin,third-generation cephalosporines,cephalosporin,susceptibility_profile,True
+35873176,treatment,aminoglycoside,aminoglycosides,aminoglycoside,susceptibility_profile,True
+35873176,treatment,fluoroquinolone,fluroquinolones,fluoroquinolone,susceptibility_profile,True
+35873176,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+35873176,treatment,infection control,infection control procedure,infection prevention/control,therapy,True
+35873176,pathogen,Enterobacterales,Enterobacterales,,,True
+35873176,pathogen,Escherichia coli,Escherichia coli,,,True
+35873176,pathogen,Klebsiella,Klebsiella spp.,,,True
+35873176,pathogen,Enterobacter,Enterobacter spp.,,,True
+35873176,pathogen,Enterobacter cloacae complex,Enterobacter cloacae complex,,,True
+35873176,pathogen,Enterobacter kobei,Enterobacter kobei,,,True
+35873176,pathogen,Enterobacter asburiae,Enterobacter asburiae,,,True
+35873176,pathogen,Enterobacter roggenkampii,Enterobacter roggenkampii,,,True
+35873176,pathogen,Enterobacter hormaechei,Enterobacter hormaechei,,,True
+35873176,pathogen,Enterobacter cloacae,E. cloacae,,,True
+36206088,disease,bacterial infection,infections,other or unspecified infection,,True
+36206088,disease,healthcare-associated infection,hospital acquired infections,other or unspecified infection,,True
+36206088,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+36206088,treatment,fusidic acid,fusidic acid,other antibiotic,susceptibility_profile,True
+36206088,treatment,glycopeptide,Glycopeptides,other antibiotic,susceptibility_profile,True
+36206088,treatment,vancomycin,vancomycin,other antibiotic,susceptibility_profile,True
+36206088,treatment,infection control,hygiene measures,infection prevention/control,therapy,True
+36206088,treatment,antibiotic therapy,antibiotic therapy,other antibiotic,therapy,True
+36206088,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+36206088,pathogen,Escherichia coli,Escherichia coli,,,True
+36206088,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36206088,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+34627933,disease,bacterial infection,infection,other or unspecified infection,,True
+34627933,disease,chronic kidney disease,chronic kidney disease,non-infectious condition,,True
+34627933,treatment,imipenem,imipenem,carbapenem,therapy,True
+34627933,treatment,meropenem,meropenem,carbapenem,therapy,True
+34627933,treatment,doripenem,doripenem,carbapenem,therapy,True
+34627933,treatment,fluoroquinolone,fluoroquinolones,fluoroquinolone,therapy,True
+34627933,pathogen,Escherichia coli,Escherichia coli,,,True
+35110510,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+35110510,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35110510,pathogen,Pseudomonas aeruginosa,Pseudomonas (P.) aeruginosa,,,True
+34982178,pathogen,Escherichia coli,Escherichia coli,,,True
+36339188,disease,central nervous system infection,Central nervous system (CNS) infection,central nervous system infection,,True
+36339188,disease,intracranial infection,intracranial infection,central nervous system infection,,True
+36339188,disease,ependymoma,ependymoma,non-infectious condition,,True
+36339188,disease,postoperative infection,postoperative infection,central nervous system infection,,True
+36339188,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36339188,resistance_gene,OXA-23,blaOXA-23,class D carbapenemase (OXA),,True
+36339188,resistance_gene,OXA-51,blaOXA-51,class D carbapenemase (OXA),,True
+34991724,disease,neonatal sepsis,neonatal sepsis,bloodstream infection/sepsis,,True
+34991724,disease,colonization,human colonizers,colonization/carriage,,True
+34991724,treatment,colistin,colistin,polymyxin,susceptibility_profile,True
+34991724,treatment,infection control,infection control practices,infection prevention/control,therapy,True
+34991724,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34991724,resistance_gene,NDM,blaNDM,class B metallo-beta-lactamase,,True
+34991724,resistance_gene,OXA-48-like,blaOXA-48,class D carbapenemase (OXA),,True
+34991724,resistance_gene,SHV,blaSHV,other resistance determinant,,True
+34991724,resistance_gene,CTX-M,blaCTXM,other resistance determinant,,True
+35799633,disease,healthcare-associated infection,nosocomial infections,other or unspecified infection,,True
+35799633,disease,intra-abdominal infection,intra-abdominal tissue,intra-abdominal infection,,True
+35799633,disease,lower respiratory tract infection,lower respiratory tract,respiratory infection,,True
+35799633,treatment,cefoperazone-sulbactam,Cefoperazone/sulbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35799633,treatment,piperacillin-tazobactam,piperacillin/tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35799633,treatment,cefuroxime,cefuroxime,cephalosporin,therapy,True
+35799633,pathogen,Escherichia coli,Escherichia coli,,,True
+35799633,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35799633,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35799633,pathogen,Enterococcus,Enterococcus,,,True
+35799633,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35799633,pathogen,Acinetobacter baumannii,Acinetobacter baumannii,,,True
+36187027,disease,sepsis,sepsis,bloodstream infection/sepsis,,True
+36187027,disease,bacterial infection,infection,other or unspecified infection,,True
+36187027,treatment,antibiotic,antibiotics,other antibiotic,therapy,True
+36187027,treatment,ampicillin,ampicillin,penicillin,susceptibility_profile,True
+36187027,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+36187027,treatment,gentamicin,gentamycin,aminoglycoside,susceptibility_profile,True
+36187027,treatment,amikacin,amikacin,aminoglycoside,susceptibility_profile,True
+36187027,treatment,amoxicillin-clavulanic acid,co-amoxiclav,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36187027,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+36187027,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36187027,treatment,clindamycin,clindamycin,other antibiotic,susceptibility_profile,True
+36187027,pathogen,Staphylococcus aureus,S. aureus,,,True
+36187027,pathogen,coagulase-negative staphylococci,Coagulase Negative Staphylococcus,,,True
+36187027,pathogen,Escherichia coli,E. coli,,,True
+36187027,pathogen,Klebsiella,Klebsiella spp,,,True
+36187027,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+34562526,disease,healthcare-associated infection,healthcare- associated infections,other or unspecified infection,,True
+34562526,disease,bacterial infection,infections,other or unspecified infection,,True
+34562526,treatment,infection control,Infection control measures,infection prevention/control,therapy,True
+34562526,pathogen,Staphylococcus aureus,MRSA,,,True
+34562526,pathogen,Enterococcus,VRE,,,True
+35019697,disease,acute respiratory distress syndrome,acute respiratory distress syndrome,non-infectious condition,,True
+35019697,disease,COVID-19,coronavirus disease 2019 (COVID-19),respiratory infection,,True
+35019697,disease,bacterial infection,infections,other or unspecified infection,,True
+35019697,disease,ventilator-associated pneumonia,ventilator-associated pneumonia,respiratory infection,,True
+35019697,disease,urinary tract infection,urinary tract infection,urinary tract infection,,True
+35019697,disease,colonization,rectal carriage,colonization/carriage,,True
+35019697,disease,healthcare-associated infection,hospital-acquired infections,other or unspecified infection,,True
+35019697,pathogen,Escherichia coli,Escherichia coli,,,True
+35019697,pathogen,SARS-CoV-2,severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2),,,True
+35019697,resistance_gene,NDM,NDM-1,class B metallo-beta-lactamase,,True
+36584225,disease,urinary tract infection,UTI,urinary tract infection,,True
+36584225,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+36584225,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35766700,disease,pneumonia,pneumonia,respiratory infection,,True
+35766700,disease,community-acquired pneumonia,community-acquired pneumonia,respiratory infection,,True
+35766700,treatment,imipenem,imipenem,carbapenem,therapy,True
+35766700,treatment,norfloxacin,norfloxacin,fluoroquinolone,therapy,True
+35766700,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35766700,resistance_gene,CTX-M,blaCTX-M,other resistance determinant,,True
+35766700,resistance_gene,SHV,blaSHV,other resistance determinant,,True
+35949468,disease,diabetic foot infection,diabetic foot infections,skin/soft tissue/bone infection,,True
+35949468,disease,diabetic foot ulcer,infected diabetic foot ulcers,skin/soft tissue/bone infection,,True
+35949468,treatment,amoxicillin-clavulanic acid,amoxicillin-clavulanic acid,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35949468,treatment,fluoroquinolone,fluoroquinolones,fluoroquinolone,susceptibility_profile,True
+35949468,treatment,gentamicin,gentamycin,aminoglycoside,susceptibility_profile,True
+35949468,treatment,imipenem,imipenem,carbapenem,therapy,True
+35949468,treatment,amikacin,amikacin,aminoglycoside,therapy,True
+35949468,treatment,third-generation cephalosporin,third generation cephalosporins,cephalosporin,susceptibility_profile,True
+35949468,treatment,vancomycin,vancomycine,other antibiotic,susceptibility_profile,True
+35949468,treatment,pristinamycin,pristinamycine,other antibiotic,susceptibility_profile,True
+35949468,treatment,fusidic acid,fusidic acid,other antibiotic,susceptibility_profile,True
+35949468,pathogen,Morganella morganii,Morganella morganii,,,True
+35949468,pathogen,Klebsiella pneumoniae,Klebsiella pneumonia,,,True
+35949468,pathogen,Escherichia coli,Escherichia coli,,,True
+35949468,pathogen,Proteus,Proteus spp.,,,True
+35949468,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35949468,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+35949468,pathogen,Streptococcus,Streptococcus spp.,,,True
+35949468,pathogen,Enterococcus,Enterococcus spp.,,,True
+34983426,disease,bacterial infection,Bacterial infections,other or unspecified infection,,True
+34983426,disease,cirrhosis,cirrhosis,non-infectious condition,,True
+34983426,disease,liver failure,liver failure,non-infectious condition,,True
+34983426,disease,spontaneous bacterial peritonitis,spontaneous bacterial peritonitis,other or unspecified infection,,True
+34983426,treatment,fluoroquinolone,Fluoroquinolones,fluoroquinolone,therapy,True
+34983426,treatment,norfloxacin,norfloxacin,fluoroquinolone,therapy,True
+34983426,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,therapy,True
+34983426,treatment,third-generation cephalosporin,third-generation cephalosporins,cephalosporin,therapy,True
+34983426,treatment,ceftriaxone,ceftriaxone,cephalosporin,therapy,True
+34983426,treatment,cefotaxime,cefotaxime,cephalosporin,therapy,True
+34983426,treatment,trimethoprim-sulfamethoxazole,trimethoprim-sulfamethoxazole,sulfonamide/trimethoprim,therapy,True
+34983426,treatment,beta-lactam-beta-lactamase inhibitor combination,β-lactam/β-lactamase inhibitor combinations,beta-lactam/beta-lactamase inhibitor,therapy,True
+34983426,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+35077523,disease,cancer,cancer,non-infectious condition,,True
+35077523,disease,bacterial infection,infection,other or unspecified infection,,True
+35077523,treatment,carbapenem,carbapenem,carbapenem,therapy,True
+35077523,treatment,antipseudomonal agent,antipseudomonal agents,other antibiotic,therapy,True
+35077523,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+35077523,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+36004324,disease,bacterial infection,infections,other or unspecified infection,,True
+36004324,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+36004324,treatment,cefotaxime,cefotaxime,cephalosporin,susceptibility_profile,True
+36004324,treatment,ampicillin,ampicillin,penicillin,susceptibility_profile,True
+36004324,treatment,cefazolin,cefazolin,cephalosporin,susceptibility_profile,True
+36004324,treatment,fluoroquinolone,fluoroquinolones,fluoroquinolone,susceptibility_profile,True
+36004324,treatment,trimethoprim-sulfamethoxazole,trimethoprim/sulfamethoxazole,sulfonamide/trimethoprim,susceptibility_profile,True
+36004324,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+36004324,treatment,aminoglycoside,aminoglycosides,aminoglycoside,therapy,True
+36004324,pathogen,Enterobacterales,Enterobacterales,,,True
+36004324,pathogen,Escherichia coli,Escherichia coli,,,True
+36004324,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35061145,treatment,cefiderocol,cefiderocol,cephalosporin,therapy,True
+35061145,treatment,meropenem-vaborbactam,meropenem-vaborbactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35061145,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35061145,treatment,aztreonam,aztreonam,monobactam,therapy,True
+35061145,treatment,ceftazidime-avibactam + aztreonam,CZA plus aztreonam,antibiotic combination,therapy,True
+35061145,treatment,meropenem-vaborbactam + aztreonam,MEV plus ATM,antibiotic combination,therapy,True
+35061145,treatment,cefiderocol + ceftazidime-avibactam,CFDC plus CZA,antibiotic combination,therapy,True
+35061145,pathogen,Enterobacterales,Enterobacterales,,,True
+35061145,resistance_gene,KPC,KPC,class A carbapenemase,,True
+35061145,resistance_gene,VIM,VIM,class B metallo-beta-lactamase,,True
+35061145,resistance_gene,OXA-48-like,OXA-48-like,class D carbapenemase (OXA),,True
+35061145,resistance_gene,NDM,NDM,class B metallo-beta-lactamase,,True
+35042878,disease,bacterial infection,bacterial infections,other or unspecified infection,,True
+35042878,treatment,antibiotic stewardship program,antibiotic stewardship program,infection prevention/control,therapy,True
+35042878,treatment,penicillin,penicillins,penicillin,therapy,True
+35042878,treatment,cephalosporin,cephalosporins,cephalosporin,therapy,True
+35066163,disease,bacterial infection,infections,other or unspecified infection,,True
+35066163,treatment,cefepime-tazobactam,cefepime-tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35066163,treatment,tazobactam,tazobactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+35066163,treatment,cefepime,cefepime,cephalosporin,therapy,True
+35066163,treatment,meropenem,meropenem,carbapenem,susceptibility_profile,True
+35066163,treatment,ertapenem,ertapenem,carbapenem,susceptibility_profile,True
+35066163,treatment,piperacillin-tazobactam,piperacillin-tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35066163,treatment,ceftazidime,ceftazidime,cephalosporin,susceptibility_profile,True
+35066163,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+35066163,treatment,ceftolozane-tazobactam,ceftolozane-tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+35066163,pathogen,Enterobacterales,Enterobacterales,,,True
+35066163,pathogen,Pseudomonas aeruginosa,P. aeruginosa,,,True
+35155675,disease,bacterial infection,bacterial infections,other or unspecified infection,,True
+35155675,disease,bloodstream infection,bloodstream infection,bloodstream infection/sepsis,,True
+35155675,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+35155675,pathogen,Escherichia coli,Escherichia coli,,,True
+35155675,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+35155675,pathogen,Citrobacter,Citrobacter spp.,,,True
+35155675,pathogen,Enterobacter cloacae,Enterobacter cloacae,,,True
+34988712,disease,COVID-19,SARS-CoV2,respiratory infection,,True
+34988712,disease,colonization,colonized,colonization/carriage,,True
+34988712,disease,pulmonary infection,pulmonary infection,respiratory infection,,True
+34988712,treatment,ceftazidime-avibactam,ceftazidime-avibactam,beta-lactam/beta-lactamase inhibitor,therapy,True
+34988712,treatment,meropenem,meropenem,carbapenem,therapy,True
+34988712,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34988712,resistance_gene,KPC,KPC-31,class A carbapenemase,,True
+36093392,disease,heart failure,Heart failure,non-infectious condition,,True
+36093392,disease,heart disease,heart disease,non-infectious condition,,True
+36093392,disease,respiratory infection,respiratory infections,respiratory infection,,True
+36093392,disease,bacterial infection,Pseudomonas aeruginosa infections,respiratory infection,,True
+36093392,treatment,ampicillin,ampicillin,penicillin,susceptibility_profile,True
+36093392,treatment,amoxicillin-clavulanic acid,amoxicillin/clavulanic acid,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36093392,treatment,cefazolin,cefazolin,cephalosporin,susceptibility_profile,True
+36093392,treatment,cefuroxime,cefuroxime,cephalosporin,susceptibility_profile,True
+36093392,treatment,ceftriaxone,ceftriaxone,cephalosporin,susceptibility_profile,True
+36093392,treatment,cefotaxime,cefotaxime,cephalosporin,susceptibility_profile,True
+36093392,treatment,cefoxitin,cefoxitin,cephalosporin,susceptibility_profile,True
+36093392,treatment,piperacillin,piperacillin,penicillin,susceptibility_profile,True
+36093392,treatment,ticarcillin-clavulanic acid,ticarcillin/clavulanic acid,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36093392,treatment,piperacillin-tazobactam,piperacillin/tazobactam,beta-lactam/beta-lactamase inhibitor,susceptibility_profile,True
+36093392,treatment,cefepime,cefepime,cephalosporin,susceptibility_profile,True
+36093392,treatment,aztreonam,aztreonam,monobactam,susceptibility_profile,True
+36093392,treatment,gentamicin,gentamicin,aminoglycoside,susceptibility_profile,True
+36093392,treatment,tobramycin,tobramycin,aminoglycoside,susceptibility_profile,True
+36093392,treatment,ciprofloxacin,ciprofloxacin,fluoroquinolone,susceptibility_profile,True
+36093392,treatment,levofloxacin,levofloxacin,fluoroquinolone,susceptibility_profile,True
+36093392,treatment,ceftazidime,ceftazidime,cephalosporin,therapy,True
+36093392,treatment,imipenem,imipenem,carbapenem,therapy,True
+36093392,treatment,meropenem,meropenem,carbapenem,therapy,True
+36093392,treatment,amikacin,amikacin,aminoglycoside,therapy,True
+36093392,pathogen,Pseudomonas aeruginosa,Pseudomonas aeruginosa,,,True
+34374347,treatment,cephalosporin,cephalosporins,cephalosporin,susceptibility_profile,True
+34374347,treatment,aztreonam,aztreonam,monobactam,susceptibility_profile,True
+34374347,treatment,carbapenem,carbapenems,carbapenem,susceptibility_profile,True
+34374347,pathogen,Enterobacterales,Enterobacteriaceae,,,True
+34374347,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34374347,pathogen,Escherichia coli,Escherichia coli,,,True
+34374347,resistance_gene,KPC,Klebsiella pneumoniae carbapenemase (KPC),class A carbapenemase,,True
+34374347,resistance_gene,OXA-48-like,oxacillinase (OXA)-48-like,class D carbapenemase (OXA),,True
+34374347,resistance_gene,NDM,New Delhi metallo-Β-lactamase (NDM),class B metallo-beta-lactamase,,True
+34374347,resistance_gene,IMP,imipenemase (IMP),class B metallo-beta-lactamase,,True
+34374347,resistance_gene,VIM,Verona integron-encoded metallo-Β-lactamase (VIM),class B metallo-beta-lactamase,,True
+34906675,disease,osteomyelitis,osteomyelitis,skin/soft tissue/bone infection,,True
+34906675,disease,bacterial infection,infections,skin/soft tissue/bone infection,,True
+34906675,disease,bone and joint infection,bone and joint infections,skin/soft tissue/bone infection,,True
+34906675,disease,pressure ulcer,pressure sores,skin/soft tissue/bone infection,,True
+34906675,disease,hip infection,hip infections,skin/soft tissue/bone infection,,True
+34906675,disease,tibial infection,tibial infections,skin/soft tissue/bone infection,,True
+34906675,disease,foot infection,foot infections,skin/soft tissue/bone infection,,True
+34906675,treatment,fluoroquinolone,fluoroquinolones,fluoroquinolone,susceptibility_profile,True
+34906675,treatment,carbapenem,carbapenems,carbapenem,therapy,True
+34906675,pathogen,Enterobacterales,Enterobacterales,,,True
+34906675,pathogen,Staphylococcus aureus,Staphylococcus aureus,,,True
+34906675,pathogen,Klebsiella pneumoniae,Klebsiella pneumoniae,,,True
+34906675,pathogen,Escherichia coli,Escherichia coli,,,True
+34906675,pathogen,Enterobacter,Enterobacter spp.,,,True

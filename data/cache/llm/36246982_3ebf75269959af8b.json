@@ -1,0 +1,71 @@
+{
+ "pmid": "36246982",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:09:41+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "erythromycin",
+    "name": "erythromycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamicin",
+    "name": "gentamicin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "chloramphenicol",
+    "name": "chloramphenicol",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "enrofloxacin",
+    "name": "enrofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "P. aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaTEM",
+    "name": "TEM"
+   },
+   {
+    "mention": "blaCTX-M",
+    "name": "CTX-M"
+   },
+   {
+    "mention": "blaSHV",
+    "name": "SHV"
+   }
+  ]
+ }
+}

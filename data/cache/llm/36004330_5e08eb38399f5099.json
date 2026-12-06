@@ -1,0 +1,42 @@
+{
+ "pmid": "36004330",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:08:05+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "urinary tract infections",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "UTIs",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "cUTIs",
+    "name": "complicated urinary tract infection",
+    "category": "urinary tract infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "bla KPC-2",
+    "name": "KPC-2"
+   }
+  ]
+ }
+}

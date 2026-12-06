@@ -1,0 +1,151 @@
+{
+ "pmid": "35966239",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:06:31+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Salmonella enteritis",
+    "name": "enteritis",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "non-Salmonella enteritis",
+    "name": "enteritis",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "Salmonella infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "Salmonella enteritidis food poisoning",
+    "name": "food poisoning",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "piperacillin",
+    "name": "piperacillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefoperazone",
+    "name": "cefoperazone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "compound trimethoprim",
+    "name": "trimethoprim-sulfamethoxazole",
+    "drug_class": "sulfonamide/trimethoprim",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "chloramphenicol",
+    "name": "chloramphenicol",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftazidime",
+    "name": "ceftazidime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefotaxime",
+    "name": "cefotaxime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefpiramide",
+    "name": "cefpiramide",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "penicillin",
+    "name": "penicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "erythromycin",
+    "name": "erythromycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cephalosporins",
+    "name": "cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "amoxicillin and potassium clavulanate",
+    "name": "amoxicillin-clavulanate",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "piperacillin",
+    "name": "piperacillin",
+    "drug_class": "penicillin",
+    "context": "therapy"
+   },
+   {
+    "mention": "tazobactam",
+    "name": "tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Salmonella",
+    "name": "Salmonella"
+   },
+   {
+    "mention": "Salmonella enteritidis",
+    "name": "Salmonella enteritidis"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

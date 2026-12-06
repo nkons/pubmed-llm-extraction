@@ -1,0 +1,71 @@
+{
+ "pmid": "35909953",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:05:20+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "polymyxins",
+    "name": "polymyxin",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "colistin sulfate",
+    "name": "colistin sulfate",
+    "drug_class": "polymyxin",
+    "context": "therapy"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriales",
+    "name": "Enterobacteriales"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaKPC",
+    "name": "KPC"
+   },
+   {
+    "mention": "blaNDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "blaOXA-48-like",
+    "name": "OXA-48-like"
+   },
+   {
+    "mention": "mcr",
+    "name": "mcr"
+   },
+   {
+    "mention": "mcr-1",
+    "name": "mcr-1"
+   }
+  ]
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "pmid": "35076335",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:12:12+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "nosocomial pneumonia",
+    "name": "pneumonia",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "cefiderocol",
+    "name": "cefiderocol",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacter cloacae",
+    "name": "Enterobacter cloacae"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Gram-negative isolates",
+    "name": "Gram-negative bacteria"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "ACT-17",
+    "name": "ACT-17"
+   },
+   {
+    "mention": "OXA-23",
+    "name": "OXA-23"
+   },
+   {
+    "mention": "PDC-30",
+    "name": "PDC-30"
+   },
+   {
+    "mention": "fiu",
+    "name": "fiu"
+   },
+   {
+    "mention": "cirA",
+    "name": "cirA"
+   },
+   {
+    "mention": "piuA/C",
+    "name": "piuA/C"
+   },
+   {
+    "mention": "pirA",
+    "name": "pirA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "pmid": "35074014",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:10:25+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "bloodstream infection",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "BSI",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "BSIs",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Staphylococcus aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "coagulase-negative Staphylococci",
+    "name": "coagulase-negative staphylococci"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "E. coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "A. baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "S. aureus",
+    "name": "Staphylococcus aureus"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

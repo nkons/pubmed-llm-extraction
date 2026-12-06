@@ -1,0 +1,117 @@
+{
+ "pmid": "36683697",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:07:37+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "Ceftazidime-avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "ceftazidime/avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "extended-spectrum cephalosporins",
+    "name": "cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "aztreonam",
+    "name": "aztreonam",
+    "drug_class": "monobactam",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "fosfomycin",
+    "name": "fosfomycin",
+    "drug_class": "fosfomycin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem/vaborbactam",
+    "name": "meropenem-vaborbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefiderocol",
+    "name": "cefiderocol",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "bla KPC-3",
+    "name": "KPC-3"
+   },
+   {
+    "mention": "bla KPC28-31-34-50",
+    "name": "KPC-28-31-34-50"
+   },
+   {
+    "mention": "bla SHV28-45-55-100-106-187-205-212",
+    "name": "SHV-28-45-55-100-106-187-205-212"
+   },
+   {
+    "mention": "bla OXA1-9-48",
+    "name": "OXA-1-9-48"
+   },
+   {
+    "mention": "bla TEM-181",
+    "name": "TEM-181"
+   },
+   {
+    "mention": "bla CTX-M-15",
+    "name": "CTX-M-15"
+   },
+   {
+    "mention": "bla OXA-9",
+    "name": "OXA-9"
+   },
+   {
+    "mention": "bla OXA48",
+    "name": "OXA-48"
+   }
+  ]
+ }
+}

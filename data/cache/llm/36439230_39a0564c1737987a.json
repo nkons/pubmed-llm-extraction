@@ -1,0 +1,57 @@
+{
+ "pmid": "36439230",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:11:00+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Catheter-related urinary tract infections",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "catheter-related urinary tract infection",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "urinary retention",
+    "name": "urinary retention",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "CRKP catheter-related urinary tract infection",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "Intermittent catheterization",
+    "name": "intermittent catheterization",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "acupuncture",
+    "name": "acupuncture",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "pelvic floor muscle training",
+    "name": "pelvic floor muscle training",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

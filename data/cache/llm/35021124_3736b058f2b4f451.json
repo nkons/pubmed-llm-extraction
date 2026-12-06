@@ -1,0 +1,59 @@
+{
+ "pmid": "35021124",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:03:30+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ertapenem",
+    "name": "ertapenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacter cloacae",
+    "name": "Enterobacter cloacae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaIMP-8",
+    "name": "IMP-8"
+   },
+   {
+    "mention": "acrB",
+    "name": "acrB"
+   },
+   {
+    "mention": "oqxA",
+    "name": "oqxA"
+   }
+  ]
+ }
+}

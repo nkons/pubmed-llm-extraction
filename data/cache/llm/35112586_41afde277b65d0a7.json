@@ -1,0 +1,52 @@
+{
+ "pmid": "35112586",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:11:32+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Pneumonia",
+    "name": "pneumonia",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "pneumonia",
+    "name": "pneumonia",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "community-acquired pneumonia (CAP)",
+    "name": "community-acquired pneumonia",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "pneumonia",
+    "name": "pneumonia",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "lung cancer",
+    "name": "lung cancer",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "Lung cancer",
+    "name": "lung cancer",
+    "category": "non-infectious condition"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "gram-negative bacteria",
+    "name": "gram-negative bacteria"
+   },
+   {
+    "mention": "P aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

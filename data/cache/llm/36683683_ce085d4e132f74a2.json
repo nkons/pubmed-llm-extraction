@@ -1,0 +1,53 @@
+{
+ "pmid": "36683683",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:07:08+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "cephalosporins",
+    "name": "cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "carbapenems",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Citrobacter",
+    "name": "Citrobacter"
+   },
+   {
+    "mention": "Citrobacter sedlakii",
+    "name": "Citrobacter sedlakii"
+   },
+   {
+    "mention": "Citrobacter amalonaticus",
+    "name": "Citrobacter amalonaticus"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "mcr-3.5",
+    "name": "mcr-3.5"
+   }
+  ]
+ }
+}

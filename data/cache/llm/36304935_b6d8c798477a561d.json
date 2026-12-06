@@ -1,0 +1,147 @@
+{
+ "pmid": "36304935",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:04:08+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "ceftolozane/tazobactam",
+    "name": "ceftolozane-tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "piperacillin/tazobactam",
+    "name": "piperacillin-tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftazidime",
+    "name": "ceftazidime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "trimethoprim/sulfamethoxazole",
+    "name": "trimethoprim-sulfamethoxazole",
+    "drug_class": "sulfonamide/trimethoprim",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamicin",
+    "name": "gentamicin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefepime",
+    "name": "cefepime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "Ceftazidime/avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "infection control",
+    "name": "infection control",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "bla NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "bla OXA-23",
+    "name": "OXA-23"
+   },
+   {
+    "mention": "bla OXA-48",
+    "name": "OXA-48"
+   },
+   {
+    "mention": "bla OXA-51",
+    "name": "OXA-51"
+   },
+   {
+    "mention": "qnrA",
+    "name": "qnrA"
+   },
+   {
+    "mention": "qnrB",
+    "name": "qnrB"
+   },
+   {
+    "mention": "qnrS",
+    "name": "qnrS"
+   },
+   {
+    "mention": "MCR-1",
+    "name": "MCR-1"
+   },
+   {
+    "mention": "MCR-2",
+    "name": "MCR-2"
+   },
+   {
+    "mention": "MCR-3",
+    "name": "MCR-3"
+   },
+   {
+    "mention": "bla NDM-1",
+    "name": "NDM-1"
+   }
+  ]
+ }
+}

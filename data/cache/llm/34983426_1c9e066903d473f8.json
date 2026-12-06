@@ -1,0 +1,111 @@
+{
+ "pmid": "34983426",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:13:53+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Bacterial infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "cirrhosis",
+    "name": "cirrhosis",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "liver failure",
+    "name": "liver failure",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "spontaneous bacterial peritonitis",
+    "name": "spontaneous bacterial peritonitis",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "Fluoroquinolones",
+    "name": "fluoroquinolone",
+    "drug_class": "fluoroquinolone",
+    "context": "therapy"
+   },
+   {
+    "mention": "norfloxacin",
+    "name": "norfloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "therapy"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "therapy"
+   },
+   {
+    "mention": "third-generation cephalosporins",
+    "name": "third-generation cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "cefotaxime",
+    "name": "cefotaxime",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "trimethoprim-sulfamethoxazole",
+    "name": "trimethoprim-sulfamethoxazole",
+    "drug_class": "sulfonamide/trimethoprim",
+    "context": "therapy"
+   },
+   {
+    "mention": "SXT",
+    "name": "trimethoprim-sulfamethoxazole",
+    "drug_class": "sulfonamide/trimethoprim",
+    "context": "therapy"
+   },
+   {
+    "mention": "G3",
+    "name": "third-generation cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   },
+   {
+    "mention": "β-lactam/β-lactamase inhibitor combinations",
+    "name": "beta-lactam/beta-lactamase inhibitor combination",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "BLBLIs",
+    "name": "beta-lactam/beta-lactamase inhibitor combination",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "carbapenems",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [],
+  "resistance_genes": []
+ }
+}

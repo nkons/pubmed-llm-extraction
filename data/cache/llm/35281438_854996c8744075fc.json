@@ -1,0 +1,61 @@
+{
+ "pmid": "35281438",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:05:48+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "healthcare associated infections",
+    "name": "healthcare-associated infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "intra-abdominal infections",
+    "name": "intra-abdominal infection",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "pneumonia",
+    "name": "pneumonia",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "carbapenem",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "Klebsiella spp.",
+    "name": "Klebsiella"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

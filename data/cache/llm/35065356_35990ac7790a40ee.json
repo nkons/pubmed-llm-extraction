@@ -1,0 +1,56 @@
+{
+ "pmid": "35065356",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:10:56+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "hospital-acquired infections",
+    "name": "hospital-acquired infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Enterobacter cloacae",
+    "name": "Enterobacter cloacae"
+   },
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   },
+   {
+    "mention": "Serratia marcescens",
+    "name": "Serratia marcescens"
+   },
+   {
+    "mention": "Citrobacter freundii",
+    "name": "Citrobacter freundii"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "NDM-5",
+    "name": "NDM-5"
+   }
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "pmid": "34374347",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:14:28+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "cephalosporins",
+    "name": "cephalosporin",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "aztreonam",
+    "name": "aztreonam",
+    "drug_class": "monobactam",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "carbapenems",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "Klebsiella pneumoniae carbapenemase (KPC)",
+    "name": "KPC"
+   },
+   {
+    "mention": "oxacillinase (OXA)-48-like",
+    "name": "OXA-48-like"
+   },
+   {
+    "mention": "New Delhi metallo-Β-lactamase (NDM)",
+    "name": "NDM"
+   },
+   {
+    "mention": "imipenemase (IMP)",
+    "name": "IMP"
+   },
+   {
+    "mention": "Verona integron-encoded metallo-Β-lactamase (VIM)",
+    "name": "VIM"
+   }
+  ]
+ }
+}

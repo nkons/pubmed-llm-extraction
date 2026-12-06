@@ -1,0 +1,63 @@
+{
+ "pmid": "36091556",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:05:27+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "bloodstream infections",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "bacteremia",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "BSI",
+    "name": "bloodstream infection",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "intra-abdominal infection",
+    "name": "intra-abdominal infection",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "colonization",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "KPC",
+    "name": "KPC"
+   },
+   {
+    "mention": "OXA",
+    "name": "OXA"
+   },
+   {
+    "mention": "NDM",
+    "name": "NDM"
+   }
+  ]
+ }
+}

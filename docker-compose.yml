@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    image: pubmed-llm-extraction
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false # without it the API still starts; extraction reuses the cache
+    volumes:
+      - ./output:/app/output
+      - ./data:/app/data

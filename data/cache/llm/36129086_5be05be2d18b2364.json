@@ -1,0 +1,81 @@
+{
+ "pmid": "36129086",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:09:06+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "tubo-ovarian infections",
+    "name": "tubo-ovarian infection",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "Salpingitis",
+    "name": "salpingitis",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "Oophoritis",
+    "name": "oophoritis",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "tubo-ovarian abscess",
+    "name": "tubo-ovarian abscess",
+    "category": "intra-abdominal infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "vancomycin",
+    "name": "vancomycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Enterobacter spp.",
+    "name": "Enterobacter"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Staphylococcus aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "Enterococcus faecalis",
+    "name": "Enterococcus faecalis"
+   },
+   {
+    "mention": "Proteus mirabilis",
+    "name": "Proteus mirabilis"
+   },
+   {
+    "mention": "Streptococcus spp.",
+    "name": "Streptococcus"
+   },
+   {
+    "mention": "Staphylococcus epidermidis",
+    "name": "Staphylococcus epidermidis"
+   },
+   {
+    "mention": "Acinetibacter spp.",
+    "name": "Acinetibacter"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

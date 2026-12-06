@@ -1,0 +1,49 @@
+{
+ "pmid": "35019772",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:09:11+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "nosocomial outbreaks",
+    "name": "nosocomial outbreak",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "community-acquired infections",
+    "name": "community-acquired infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaIMP-8",
+    "name": "IMP-8"
+   },
+   {
+    "mention": "KPC-2",
+    "name": "KPC-2"
+   },
+   {
+    "mention": "OXA-48-like",
+    "name": "OXA-48"
+   }
+  ]
+ }
+}

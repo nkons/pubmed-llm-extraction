@@ -1,0 +1,27 @@
+{
+ "pmid": "35522809",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:08:57+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infected",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "A. baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

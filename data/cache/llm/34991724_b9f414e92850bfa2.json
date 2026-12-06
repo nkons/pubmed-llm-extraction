@@ -1,0 +1,62 @@
+{
+ "pmid": "34991724",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:13:22+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "neonatal sepsis",
+    "name": "neonatal sepsis",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "human colonizers",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "infection control practices",
+    "name": "infection control practices",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaNDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "blaOXA-48",
+    "name": "OXA-48"
+   },
+   {
+    "mention": "blaSHV",
+    "name": "SHV"
+   },
+   {
+    "mention": "blaCTXM",
+    "name": "CTXM"
+   }
+  ]
+ }
+}

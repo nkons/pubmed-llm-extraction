@@ -1,0 +1,38 @@
+{
+ "pmid": "36275019",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:06:39+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "pre-operation infection (POI)",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "hepatocellular carcinoma (HCC)",
+    "name": "hepatocellular carcinoma",
+    "category": "non-infectious condition"
+   }
+  ],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

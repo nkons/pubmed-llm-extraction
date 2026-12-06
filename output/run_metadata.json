@@ -1,0 +1,16 @@
+{
+  "search_url": "https://pubmed.ncbi.nlm.nih.gov/?term=carbapenem+resistance&filter=dates.2022%2F1%2F1-2022%2F1%2F30&filter=simsearch1.fha&filter=simsearch2.ffrft&filter=hum_ani.humans",
+  "source": "pubmed_html",
+  "total_found": 169,
+  "papers": 169,
+  "max_papers": null,
+  "complete": true,
+  "status_counts": {
+    "cached": 169
+  },
+  "llm_model": "gemini-3.5-flash-lite",
+  "llm_base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "prompt_version": "2026-09-27.1",
+  "started_at": "2026-09-27T11:35:24+00:00",
+  "finished_at": "2026-09-27T11:35:49+00:00"
+}

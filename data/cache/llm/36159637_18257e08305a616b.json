@@ -1,0 +1,42 @@
+{
+ "pmid": "36159637",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:08:25+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [],
+  "pathogens": [
+   {
+    "mention": "Enterobacterales",
+    "name": "Enterobacterales"
+   },
+   {
+    "mention": "bacteria",
+    "name": "bacteria"
+   },
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "OXA-181",
+    "name": "OXA-181"
+   },
+   {
+    "mention": "bla OXA-181",
+    "name": "OXA-181"
+   },
+   {
+    "mention": "qnrS1",
+    "name": "qnrS1"
+   }
+  ]
+ }
+}

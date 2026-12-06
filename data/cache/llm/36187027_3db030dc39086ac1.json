@@ -1,0 +1,144 @@
+{
+ "pmid": "36187027",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:13:30+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "sepsis",
+    "name": "sepsis",
+    "category": "bloodstream infection/sepsis"
+   },
+   {
+    "mention": "infection",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "bacterial sepsis",
+    "name": "sepsis",
+    "category": "bloodstream infection/sepsis"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "antibiotics",
+    "name": "antibiotics",
+    "drug_class": "other antibiotic",
+    "context": "therapy"
+   },
+   {
+    "mention": "ampicillin",
+    "name": "ampicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ampicillin",
+    "name": "ampicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamycin",
+    "name": "gentamicin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "co-amoxiclav",
+    "name": "amoxicillin-clavulanate",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "amikacin",
+    "name": "amikacin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "clindamycin",
+    "name": "clindamycin",
+    "drug_class": "other antibiotic",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ampicillin",
+    "name": "ampicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "gentamycin",
+    "name": "gentamicin",
+    "drug_class": "aminoglycoside",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "S. aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "Coagulase Negative Staphylococcus",
+    "name": "coagulase-negative staphylococcus"
+   },
+   {
+    "mention": "E. coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella spp",
+    "name": "Klebsiella species"
+   },
+   {
+    "mention": "Pseudomonas aeruginosa",
+    "name": "Pseudomonas aeruginosa"
+   },
+   {
+    "mention": "Pseudomonas aeruginosawere",
+    "name": "Pseudomonas aeruginosa"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

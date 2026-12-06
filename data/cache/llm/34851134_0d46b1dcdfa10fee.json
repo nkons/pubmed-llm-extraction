@@ -1,0 +1,122 @@
+{
+ "pmid": "34851134",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:03:26+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "antibiotic-associated hemorrhagic colitis",
+    "name": "antibiotic-associated hemorrhagic colitis",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "urinary tract infection",
+    "name": "urinary tract infection",
+    "category": "urinary tract infection"
+   },
+   {
+    "mention": "bacteremia",
+    "name": "bacteremia",
+    "category": "bloodstream infection/sepsis"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "carbapenems",
+    "name": "carbapenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ceftriaxone",
+    "name": "ceftriaxone",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "ciprofloxacin",
+    "name": "ciprofloxacin",
+    "drug_class": "fluoroquinolone",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "colistin",
+    "name": "colistin",
+    "drug_class": "polymyxin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "tigecycline",
+    "name": "tigecycline",
+    "drug_class": "tetracycline/glycylcycline",
+    "context": "susceptibility_profile"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella oxytoca",
+    "name": "Klebsiella oxytoca"
+   },
+   {
+    "mention": "Klebsiella grimontii",
+    "name": "Klebsiella grimontii"
+   },
+   {
+    "mention": "Klebsiella huaxiensis",
+    "name": "Klebsiella huaxiensis"
+   },
+   {
+    "mention": "Klebsiella michiganensis",
+    "name": "Klebsiella michiganensis"
+   },
+   {
+    "mention": "K. oxytoca",
+    "name": "Klebsiella oxytoca"
+   },
+   {
+    "mention": "Klebsiella pasteurii",
+    "name": "Klebsiella pasteurii"
+   },
+   {
+    "mention": "Klebsiella spallanzanii",
+    "name": "Klebsiella spallanzanii"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. oxytoca",
+    "name": "Klebsiella oxytoca"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "blaOXY",
+    "name": "OXY"
+   },
+   {
+    "mention": "CTX-M",
+    "name": "CTX-M"
+   },
+   {
+    "mention": "TEM",
+    "name": "TEM"
+   },
+   {
+    "mention": "SHV",
+    "name": "SHV"
+   },
+   {
+    "mention": "blaKPC-2",
+    "name": "KPC-2"
+   }
+  ]
+ }
+}

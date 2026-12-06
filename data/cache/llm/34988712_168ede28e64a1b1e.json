@@ -1,0 +1,59 @@
+{
+ "pmid": "34988712",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:14:20+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "SARS-CoV2",
+    "name": "COVID-19",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "colonized",
+    "name": "colonization",
+    "category": "colonization/carriage"
+   },
+   {
+    "mention": "pulmonary infection",
+    "name": "pulmonary infection",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "ceftazidime-avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "meropenem",
+    "name": "meropenem",
+    "drug_class": "carbapenem",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "KPC-31",
+    "name": "KPC-31"
+   },
+   {
+    "mention": "KPC-3",
+    "name": "KPC-3"
+   }
+  ]
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "pmid": "35799633",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:13:26+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "nosocomial infections",
+    "name": "nosocomial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "intra-abdominal tissue",
+    "name": "intra-abdominal infection",
+    "category": "intra-abdominal infection"
+   },
+   {
+    "mention": "lower respiratory tract",
+    "name": "lower respiratory tract infection",
+    "category": "respiratory infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "Cefoperazone/sulbactam",
+    "name": "cefoperazone-sulbactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "piperacillin/tazobactam",
+    "name": "piperacillin-tazobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "cefuroxime",
+    "name": "cefuroxime",
+    "drug_class": "cephalosporin",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Escherichia coli",
+    "name": "Escherichia coli"
+   },
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   },
+   {
+    "mention": "Enterococcus",
+    "name": "Enterococcus"
+   },
+   {
+    "mention": "Staphylococcus aureus",
+    "name": "Staphylococcus aureus"
+   },
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

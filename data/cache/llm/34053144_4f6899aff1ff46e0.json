@@ -1,0 +1,106 @@
+{
+ "pmid": "34053144",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:05:09+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "respiratory",
+    "name": "respiratory disease",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "brain",
+    "name": "brain disease",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "digestive tract",
+    "name": "digestive tract disease",
+    "category": "non-infectious condition"
+   },
+   {
+    "mention": "cardiovascular",
+    "name": "cardiovascular disease",
+    "category": "non-infectious condition"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "Ceftazidime-avibactam",
+    "name": "ceftazidime-avibactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Klebsiella pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   },
+   {
+    "mention": "K. pneumoniae",
+    "name": "Klebsiella pneumoniae"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "KPC",
+    "name": "KPC"
+   },
+   {
+    "mention": "NDM",
+    "name": "NDM"
+   },
+   {
+    "mention": "OXA-48",
+    "name": "OXA-48"
+   },
+   {
+    "mention": "VIM",
+    "name": "VIM"
+   },
+   {
+    "mention": "IMP",
+    "name": "IMP"
+   },
+   {
+    "mention": "CIM",
+    "name": "CIM"
+   },
+   {
+    "mention": "SPM",
+    "name": "SPM"
+   },
+   {
+    "mention": "TMB",
+    "name": "TMB"
+   },
+   {
+    "mention": "SMB",
+    "name": "SMB"
+   },
+   {
+    "mention": "SIM",
+    "name": "SIM"
+   },
+   {
+    "mention": "AIM",
+    "name": "AIM"
+   },
+   {
+    "mention": "DIM",
+    "name": "DIM"
+   },
+   {
+    "mention": "blaNDM-1",
+    "name": "NDM-1"
+   },
+   {
+    "mention": "blaNDM-5",
+    "name": "NDM-5"
+   }
+  ]
+ }
+}

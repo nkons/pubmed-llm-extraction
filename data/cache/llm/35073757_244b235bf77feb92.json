@@ -1,0 +1,107 @@
+{
+ "pmid": "35073757",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:11:09+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   },
+   {
+    "mention": "structural lung disease",
+    "name": "structural lung disease",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "cystic fibrosis",
+    "name": "cystic fibrosis",
+    "category": "respiratory infection"
+   },
+   {
+    "mention": "Mab infections",
+    "name": "bacterial infection",
+    "category": "other or unspecified infection"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "durlobactam",
+    "name": "durlobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "DUR",
+    "name": "durlobactam",
+    "drug_class": "beta-lactam/beta-lactamase inhibitor",
+    "context": "therapy"
+   },
+   {
+    "mention": "amoxicillin",
+    "name": "amoxicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "imipenem",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "cefuroxime",
+    "name": "cefuroxime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "AMOX",
+    "name": "amoxicillin",
+    "drug_class": "penicillin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "IMI",
+    "name": "imipenem",
+    "drug_class": "carbapenem",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "CXM",
+    "name": "cefuroxime",
+    "drug_class": "cephalosporin",
+    "context": "susceptibility_profile"
+   },
+   {
+    "mention": "CXM-DUR-AMOX",
+    "name": "cefuroxime-durlobactam-amoxicillin",
+    "drug_class": "antibiotic combination",
+    "context": "therapy"
+   },
+   {
+    "mention": "IMI-DUR-AMOX",
+    "name": "imipenem-durlobactam-amoxicillin",
+    "drug_class": "antibiotic combination",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Mycobacterium abscessus",
+    "name": "Mycobacterium abscessus"
+   },
+   {
+    "mention": "Mab",
+    "name": "Mycobacterium abscessus"
+   },
+   {
+    "mention": "Mab subsp. abscessus",
+    "name": "Mycobacterium abscessus"
+   }
+  ],
+  "resistance_genes": []
+ }
+}

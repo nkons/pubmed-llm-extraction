@@ -1,0 +1,11 @@
+.venv
+.env
+output
+data
+dist
+tests
+scripts
+**/__pycache__
+.pytest_cache
+.ruff_cache
+*.zip

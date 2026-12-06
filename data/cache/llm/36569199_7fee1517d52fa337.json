@@ -1,0 +1,71 @@
+{
+ "pmid": "36569199",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:07:29+00:00",
+ "entities": {
+  "diseases": [],
+  "treatments": [
+   {
+    "mention": "fecal microbiota transplantation",
+    "name": "fecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "FMT",
+    "name": "fecal microbiota transplantation",
+    "drug_class": "other non-antibiotic therapy",
+    "context": "therapy"
+   },
+   {
+    "mention": "decolonization",
+    "name": "decolonization",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   },
+   {
+    "mention": "infection control measures",
+    "name": "infection control measures",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Enterobacteriaceae",
+    "name": "Enterobacteriaceae"
+   },
+   {
+    "mention": "Citrobacter freundii",
+    "name": "Citrobacter freundii"
+   },
+   {
+    "mention": "Enterobacter cloacae",
+    "name": "Enterobacter cloacae"
+   },
+   {
+    "mention": "E. hormaechei",
+    "name": "Enterobacter hormaechei"
+   },
+   {
+    "mention": "C. freundii",
+    "name": "Citrobacter freundii"
+   },
+   {
+    "mention": "E. hormaechei",
+    "name": "Enterobacter hormaechei"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "OXA-48",
+    "name": "OXA-48"
+   },
+   {
+    "mention": "bla OXA-48",
+    "name": "OXA-48"
+   }
+  ]
+ }
+}

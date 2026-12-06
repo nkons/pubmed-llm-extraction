@@ -1,0 +1,63 @@
+{
+ "pmid": "35063032",
+ "model": "gemini-3.5-flash-lite",
+ "prompt_version": "2026-09-27.1",
+ "created_at": "2026-09-27T10:06:12+00:00",
+ "entities": {
+  "diseases": [
+   {
+    "mention": "Coronavirus 2019 (COVID-19)",
+    "name": "COVID-19",
+    "category": "non-infectious condition"
+   }
+  ],
+  "treatments": [
+   {
+    "mention": "personal protective equipment (PPE)",
+    "name": "personal protective equipment",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   },
+   {
+    "mention": "hand hygiene",
+    "name": "hand hygiene",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   },
+   {
+    "mention": "PPE",
+    "name": "personal protective equipment",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   },
+   {
+    "mention": "environmental cleaning/disinfection",
+    "name": "environmental cleaning/disinfection",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   },
+   {
+    "mention": "patient screening",
+    "name": "patient screening",
+    "drug_class": "infection prevention/control",
+    "context": "therapy"
+   }
+  ],
+  "pathogens": [
+   {
+    "mention": "Acinetobacter baumannii",
+    "name": "Acinetobacter baumannii"
+   },
+   {
+    "mention": "Candida auris",
+    "name": "Candida auris"
+   }
+  ],
+  "resistance_genes": [
+   {
+    "mention": "OXA-23",
+    "name": "OXA-23"
+   }
+  ]
+ }
+}
