@@ -398,6 +398,7 @@ scripts/package.py          builds a self-contained release zip
 data/cache/                 cached LLM answers (makes runs reproducible without a key)
 output/                     papers.csv, entities.csv, run_metadata.json, visual_analysis.xlsx
 docs/images/                PNG exports of the workbook's charts, shown in this README
+.github/                    CI workflow (ruff + tests on every pull request) and CODEOWNERS
 PROBLEM.md                  the problem statement and how this project addresses it
 LICENSE.md                  PolyForm Noncommercial License 1.0.0
 requirements.lock           tested dependency versions
