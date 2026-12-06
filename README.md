@@ -1,7 +1,5 @@
 # PubMed LLM Extraction
 
-**Author:** Nikolaos Konstantinou (<https://nkons.github.io>)
-
 An API-triggered pipeline that scrapes the PubMed search for **"carbapenem resistance"** (PubMed publication date 1–30 January 2022, has abstract, free full text, humans: 169 papers), uses a free LLM to extract **diseases, treatments, pathogens and resistance genes** from each abstract, stores the results as CSV, and builds an Excel workbook of native charts (`visual_analysis.xlsx`).
 
 > **Case study.** The brief this project was built against (requirements and target
@@ -22,6 +20,11 @@ POST /scrape ──► Scraper ──────────────► LLM
 - **Outputs:** `output/papers.csv` and `output/entities.csv` (extracted data) and
   `output/visual_analysis.xlsx` (charts). The workbook's Summary sheet lists the key findings;
   each has a sheet with the chart behind it.
+
+![Heatmap of pathogens against resistance genes: KPC, NDM and OXA-48-like appear mostly with Klebsiella pneumoniae; OXA-23 and OXA-51 with Acinetobacter baumannii](docs/images/heatmap-pathogen-x-gene.png)
+
+*Pathogens x resistance genes: number of papers that mention both. From the `Pathogen x Gene`
+sheet of `visual_analysis.xlsx`; more charts below the key findings.*
 
 Key findings (counts are numbers of papers):
 
@@ -52,6 +55,39 @@ Key findings (counts are numbers of papers):
    - 9 papers involve COVID-19.
 7. **Geography.** Based on the first author's affiliation, the papers come from 39 countries.
    China leads with 52 papers (31%), followed by the United States (17) and Brazil (9).
+
+<details>
+<summary><b>More charts from <code>visual_analysis.xlsx</code></b> (11 charts; click to expand)</summary>
+<br>
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/images/pathogens-top15.png"><img src="docs/images/pathogens-top15.png" alt="Top 15 pathogens by number of papers: Klebsiella pneumoniae (71) leads, followed by Enterobacterales, Escherichia coli, Acinetobacter baumannii and Pseudomonas aeruginosa"></a></td>
+    <td width="50%"><a href="docs/images/resistance-genes-top15.png"><img src="docs/images/resistance-genes-top15.png" alt="Top 15 resistance gene families by number of papers: KPC (36), NDM (30) and OXA-48-like (24) lead"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/images/carbapenemase-classes.png"><img src="docs/images/carbapenemase-classes.png" alt="Carbapenemase classes by number of papers: class A, class B (metallo-beta-lactamases) and class D (OXA) appear in similar numbers of papers"></a></td>
+    <td width="50%"><a href="docs/images/drug-groups-therapy-vs-tested.png"><img src="docs/images/drug-groups-therapy-vs-tested.png" alt="Drug groups discussed as therapy versus only tested: newer beta-lactam combinations and cefiderocol are mostly discussed as therapy; carbapenems, polymyxins, aminoglycosides and tetracyclines about half the time"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/images/treatments-top15.png"><img src="docs/images/treatments-top15.png" alt="Top 15 drugs and interventions, split into therapy and susceptibility-profile mentions: meropenem and imipenem appear mostly as susceptibility results, ceftazidime-avibactam mostly as therapy"></a></td>
+    <td width="50%"><a href="docs/images/drug-classes-therapy.png"><img src="docs/images/drug-classes-therapy.png" alt="Drug classes discussed as therapy: carbapenems and beta-lactam/beta-lactamase inhibitor combinations lead"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/images/heatmap-pathogen-x-treatment.png"><img src="docs/images/heatmap-pathogen-x-treatment.png" alt="Heatmap of pathogens against therapies: ceftazidime-avibactam is most often discussed with Klebsiella pneumoniae (9 papers)"></a></td>
+    <td width="50%"><a href="docs/images/heatmap-disease-x-treatment.png"><img src="docs/images/heatmap-disease-x-treatment.png" alt="Heatmap of conditions against therapies: infection control appears most with colonization, hand hygiene with COVID-19"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/images/diseases-top15.png"><img src="docs/images/diseases-top15.png" alt="Top 15 diseases and conditions by number of papers: colonization and healthcare-associated infection (19 each) lead"></a></td>
+    <td width="50%"><a href="docs/images/infection-types.png"><img src="docs/images/infection-types.png" alt="Infection types by number of papers: respiratory and bloodstream infections are the leading specific types"></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/images/countries-top15.png"><img src="docs/images/countries-top15.png" alt="Top 15 countries by number of papers (first author's affiliation): China (52) leads, followed by the United States (17) and Brazil (9)"></a></td>
+    <td width="50%"></td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
@@ -361,6 +397,7 @@ tests/                      one test module per area; fixtures/ holds saved PubM
 scripts/package.py          builds a self-contained release zip
 data/cache/                 cached LLM answers (makes runs reproducible without a key)
 output/                     papers.csv, entities.csv, run_metadata.json, visual_analysis.xlsx
+docs/images/                PNG exports of the workbook's charts, shown in this README
 PROBLEM.md                  the problem statement and how this project addresses it
 LICENSE.md                  PolyForm Noncommercial License 1.0.0
 requirements.lock           tested dependency versions

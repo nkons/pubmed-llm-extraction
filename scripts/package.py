@@ -3,7 +3,8 @@
     python scripts/package.py
 
 creates dist/pubmed-llm-extraction.zip with everything under a `pubmed-llm-extraction/` folder:
-    source code, tests, Docker files, README, PROBLEM.md, LICENSE.md and LLM cache
+    source code, tests, Docker files, README (with its chart images), PROBLEM.md, LICENSE.md
+    and LLM cache
     output/papers.csv, output/entities.csv   extracted data
     output/run_metadata.json                 how the outputs were produced
     output/visual_analysis.xlsx              visual analysis
@@ -36,6 +37,7 @@ CODE_ITEMS = [
     "src",
     "tests",
     "scripts",
+    "docs",  # chart images shown in the README
     "data/cache",  # cached LLM answers: anyone can reproduce the CSVs without an API key
     "output/.gitkeep",
 ]
